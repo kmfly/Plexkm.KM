@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="13031">
+    <defaultcontrol always="true">300</defaultcontrol>
+    <allowoverlay>yes</allowoverlay>
+    <coordinates>
+        <system>1</system>
+        <posx>0</posx>
+        <posy>0</posy>
+    </coordinates>
+    <controls>
+        <control type="image">
+            <visible>!String.IsEqual(Window(10000).Property(PlexKM.Confirm.WindowedVideo),1)</visible>
+            <left>0</left>
+            <top>0</top>
+            <width>100%</width>
+            <height>100%</height>
+            <texture colordiffuse="FF111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture>
+        </control>
+        <control type="image">
+            <visible>!String.IsEqual(Window(10000).Property(PlexKM.Confirm.WindowedVideo),1)</visible>
+            <left>0</left>
+            <top>0</top>
+            <width>100%</width>
+            <height>100%</height>
+            <texture colordiffuse="00111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+        </control>
+
+        <control type="group">
+            <left>560</left>
+            <top>250</top>
+            <width>800</width>
+            <height>520</height>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>800</width>
+                <height>520</height>
+                <texture colordiffuse="FA050607">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>800</width>
+                <height>1</height>
+                <texture colordiffuse="66FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left>
+                <bottom>0</bottom>
+                <width>800</width>
+                <height>1</height>
+                <texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>1</width>
+                <height>520</height>
+                <texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="image">
+                <right>0</right>
+                <top>0</top>
+                <width>1</width>
+                <height>520</height>
+                <texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="label">
+                <left>42</left>
+                <top>28</top>
+                <width>520</width>
+                <height>54</height>
+                <font>plexkm_home_row_title</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Confirm.Title)]</label>
+            </control>
+            <control type="image">
+                <left>42</left>
+                <top>92</top>
+                <width>716</width>
+                <height>2</height>
+                <texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="group">
+                <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasIcons),1)</visible>
+                <left>42</left>
+                <top>112</top>
+                <width>716</width>
+                <height>38</height>
+                <control type="image">
+                    <left>0</left>
+                    <top>2</top>
+                    <width>96</width>
+                    <height>30</height>
+                    <texture>$INFO[Window(10000).Property(PlexKM.Confirm.Icon1)]</texture>
+                    <aspectratio>keep</aspectratio>
+                </control>
+                <control type="image">
+                    <left>114</left>
+                    <top>2</top>
+                    <width>96</width>
+                    <height>30</height>
+                    <texture>$INFO[Window(10000).Property(PlexKM.Confirm.Icon2)]</texture>
+                    <aspectratio>keep</aspectratio>
+                </control>
+            </control>
+            <control type="textbox">
+                <visible>!String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasIcons),1) + !String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasCine21Rows),1)</visible>
+                <left>42</left>
+                <top>125</top>
+                <width>716</width>
+                <height>240</height>
+                <font>plexkm_home_nav</font>
+                <textcolor>DDFFFFFF</textcolor>
+                <aligny>top</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Confirm.Message)]</label>
+            </control>
+            <control type="textbox">
+                <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasIcons),1) + !String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasCine21Rows),1)</visible>
+                <left>42</left>
+                <top>158</top>
+                <width>716</width>
+                <height>220</height>
+                <font>plexkm_home_nav</font>
+                <textcolor>DDFFFFFF</textcolor>
+                <aligny>top</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Confirm.Message)]</label>
+            </control>
+
+            <control type="group">
+                <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.HasCine21Rows),1)</visible>
+                <left>42</left>
+                <top>128</top>
+                <width>760</width>
+                <height>248</height>
+                <control type="label">
+                    <left>0</left>
+                    <top>0</top>
+                    <width>716</width>
+                    <height>34</height>
+                    <font>plexkm_home_nav</font>
+                    <textcolor>DDFFFFFF</textcolor>
+                    <aligny>center</aligny>
+                    <label>최근 추가 영화 중 씨네21 평점 매칭 항목</label>
+                </control>
+
+                <control type="group">
+                    <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.Cine21.Row1.Visible),1)</visible>
+                    <left>0</left>
+                    <top>58</top>
+                    <width>760</width>
+                    <height>48</height>
+                    <!-- v1584: Shift the Cine21 block left and reserve the full Korean label width. -->
+                    <control type="label"><left>0</left><top>0</top><width>360</width><height>48</height><font>plexkm_home_nav</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row1.Title)]</label></control>
+                    <control type="image"><left>364</left><top>10</top><width>66</width><height>26</height><texture>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21LogoIcon)]</texture><aspectratio>keep</aspectratio></control>
+                    <control type="label"><left>434</left><top>0</top><width>84</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>전문가</label></control>
+                    <control type="label"><left>520</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row1.Critic)]</label></control>
+                    <control type="label"><left>600</left><top>0</top><width>54</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>관객</label></control>
+                    <control type="label"><left>656</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row1.Audience)]</label></control>
+                </control>
+
+                <control type="group">
+                    <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.Cine21.Row2.Visible),1)</visible>
+                    <left>0</left>
+                    <top>112</top>
+                    <width>760</width>
+                    <height>48</height>
+                    <!-- v1584: Shift the Cine21 block left and reserve the full Korean label width. -->
+                    <control type="label"><left>0</left><top>0</top><width>360</width><height>48</height><font>plexkm_home_nav</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row2.Title)]</label></control>
+                    <control type="image"><left>364</left><top>10</top><width>66</width><height>26</height><texture>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21LogoIcon)]</texture><aspectratio>keep</aspectratio></control>
+                    <control type="label"><left>434</left><top>0</top><width>84</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>전문가</label></control>
+                    <control type="label"><left>520</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row2.Critic)]</label></control>
+                    <control type="label"><left>600</left><top>0</top><width>54</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>관객</label></control>
+                    <control type="label"><left>656</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row2.Audience)]</label></control>
+                </control>
+
+                <control type="group">
+                    <visible>String.IsEqual(Window(10000).Property(PlexKM.Confirm.Cine21.Row3.Visible),1)</visible>
+                    <left>0</left>
+                    <top>166</top>
+                    <width>760</width>
+                    <height>48</height>
+                    <!-- v1584: Shift the Cine21 block left and reserve the full Korean label width. -->
+                    <control type="label"><left>0</left><top>0</top><width>360</width><height>48</height><font>plexkm_home_nav</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row3.Title)]</label></control>
+                    <control type="image"><left>364</left><top>10</top><width>66</width><height>26</height><texture>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21LogoIcon)]</texture><aspectratio>keep</aspectratio></control>
+                    <control type="label"><left>434</left><top>0</top><width>84</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>전문가</label></control>
+                    <control type="label"><left>520</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row3.Critic)]</label></control>
+                    <control type="label"><left>600</left><top>0</top><width>54</width><height>48</height><font>plexkm_font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>관객</label></control>
+                    <control type="label"><left>656</left><top>0</top><width>76</width><height>48</height><font>plexkm_home_nav_focus</font><textcolor>FFE5B400</textcolor><align>center</align><aligny>center</aligny><label>$INFO[Window(10000).Property(PlexKM.Confirm.Cine21.Row3.Audience)]</label></control>
+                </control>
+            </control>
+
+            <!-- v1692: all PKM action buttons use complete white boxes and solid PKM-gold focus bars. -->
+            <control type="group">
+                <left>330</left>
+                <top>405</top>
+                <width>180</width>
+                <height>64</height>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>62</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>0</top><width>2</width><height>64</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>178</left><top>0</top><width>2</width><height>64</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="group">
+                <left>330</left>
+                <top>405</top>
+                <width>180</width>
+                <height>64</height>
+                <visible>Control.HasFocus(300)</visible>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>64</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="button" id="300">
+                <left>330</left><top>405</top><width>180</width><height>64</height>
+                <font>plexkm_home_nav_focus</font>
+                <textcolor>AAFFFFFF</textcolor>
+                <focusedcolor>FF111111</focusedcolor>
+                <align>center</align><aligny>center</aligny>
+                <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturefocus>
+                <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturenofocus>
+                <label>$INFO[Window(10000).Property(PlexKM.Confirm.Yes)]</label>
+                <onleft>301</onleft><onright>301</onright><onup>300</onup><ondown>300</ondown>
+            </control>
+
+            <control type="group">
+                <left>540</left>
+                <top>405</top>
+                <width>180</width>
+                <height>64</height>
+                <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Confirm.No))</visible>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>62</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>0</top><width>2</width><height>64</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>178</left><top>0</top><width>2</width><height>64</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="group">
+                <left>540</left>
+                <top>405</top>
+                <width>180</width>
+                <height>64</height>
+                <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Confirm.No)) + Control.HasFocus(301)</visible>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>64</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="button" id="301">
+                <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Confirm.No))</visible>
+                <left>540</left><top>405</top><width>180</width><height>64</height>
+                <font>plexkm_home_nav_focus</font>
+                <textcolor>AAFFFFFF</textcolor>
+                <focusedcolor>FF111111</focusedcolor>
+                <align>center</align><aligny>center</aligny>
+                <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturefocus>
+                <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturenofocus>
+                <label>$INFO[Window(10000).Property(PlexKM.Confirm.No)]</label>
+                <onleft>300</onleft><onright>300</onright><onup>301</onup><ondown>301</ondown>
+            </control>
+        </control>
+
+        <!-- v1312: PKM Home-style notification overlay for PKM settings dialogs.
+             This mirrors skin.plex.km/xml/Includes_PKM_Notify.xml so Plex
+             connection errors do not fall back to Kodi's text-only native toast. -->
+        <control type="group" id="9960">
+            <left>1420</left>
+            <top>62</top>
+            <width>460</width>
+            <height>124</height>
+            <visible>String.IsEqual(Window(10000).Property(PlexKM.Notify.Active),1) + !String.IsEqual(Window(10000).Property(PlexKM.MainPlaybackActive),1) + [String.IsEmpty(Window(10000).Property(PlexKM.Notify.HomeOnly)) | !String.IsEqual(Window(10000).Property(PlexKM.Notify.HomeOnly),1) | String.IsEqual(Window(10000).Property(PlexKM.Window.IsHome),1)]</visible>
+            <animation effect="fade" start="0" end="100" time="120">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="120">Hidden</animation>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>460</width>
+                <height>124</height>
+                <texture colordiffuse="F21B1F21">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>3</width>
+                <height>124</height>
+                <texture colordiffuse="FFFFC400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="label">
+                <left>28</left>
+                <top>17</top>
+                <width>404</width>
+                <height>25</height>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Notify.Title)]</label>
+                <font>plexkm_notify_title</font>
+                <textcolor>FFFFC400</textcolor>
+                <shadowcolor>AA000000</shadowcolor>
+            </control>
+            <control type="label">
+                <left>28</left>
+                <top>56</top>
+                <width>404</width>
+                <height>22</height>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Notify.Line1)]</label>
+                <font>plexkm_small</font>
+                <textcolor>EEFFFFFF</textcolor>
+                <shadowcolor>AA000000</shadowcolor>
+            </control>
+            <control type="label">
+                <left>28</left>
+                <top>84</top>
+                <width>404</width>
+                <height>22</height>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Notify.Line2)]</label>
+                <font>plexkm_small</font>
+                <textcolor>EEFFFFFF</textcolor>
+                <shadowcolor>AA000000</shadowcolor>
+            </control>
+        </control>
+    </controls>
+</window>

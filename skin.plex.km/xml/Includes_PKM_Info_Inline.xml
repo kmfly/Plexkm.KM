@@ -22,7 +22,7 @@
                 <width>100%</width>
                 <height>100%</height>
                 <visible>!Control.HasFocus(8990) + !Control.HasFocus(9000) + !String.IsEqual(Window.Property(PlexKM.Info.SidebarOpen),1)</visible>
-                <texture colordiffuse="$INFO[Window.Property(PlexKM.Home.DynamicBgSideOpaqueColor)]">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                <texture colordiffuse="$INFO[Window.Property(PlexKM.Home.DynamicBgSideOpaqueColor)]">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
             </control>
             <control type="image">
                 <left>300</left>
@@ -30,7 +30,7 @@
                 <width>100%</width>
                 <height>100%</height>
                 <visible>Control.HasFocus(8990) | Control.HasFocus(9000) | String.IsEqual(Window.Property(PlexKM.Info.SidebarOpen),1)</visible>
-                <texture colordiffuse="$INFO[Window.Property(PlexKM.Home.DynamicBgSideOpaqueColor)]">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                <texture colordiffuse="$INFO[Window.Property(PlexKM.Home.DynamicBgSideOpaqueColor)]">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
             </control>
 
             <!-- Only this right-side content group moves when the existing sidebar is collapsed/expanded. -->
@@ -60,7 +60,7 @@
                     <top>0</top>
                     <width>1220</width>
                     <height>680</height>
-                    <texture diffuse="special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/overlays/new_bingie_spotlight_diffuse1_info.png">$INFO[Window(10000).Property(PlexKM.Info.Art)]</texture>
+                    <texture diffuse="special://home/addons/plugin.video.km/resources/skins/Default/media/common/overlays/new_bingie_spotlight_diffuse1_info.png">$INFO[Window(10000).Property(PlexKM.Info.Art)]</texture>
                     <aspectratio align="right" aligny="top">keep</aspectratio>
                     <colordiffuse>E8FFFFFF</colordiffuse>
                     <fadetime>180</fadetime>
@@ -124,7 +124,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -148,7 +148,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -172,7 +172,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -196,7 +196,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -220,7 +220,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -244,7 +244,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -268,7 +268,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -292,7 +292,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -316,7 +316,7 @@
                             <top>4</top>
                             <width>18</width>
                             <height>18</height>
-                            <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
+                            <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/progress/timer/timer_remaining.png</texture>
                         </control>
                         <control type="label">
                             <left>24</left>
@@ -382,7 +382,7 @@
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.Cine21BarDisplay))</visible>
                             <control type="image">
                                 <left>-1</left><top>2</top><width>70</width><height>28</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/cine21/cine21_logo_meta.png</texture><aspectratio>keep</aspectratio>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/cine21/cine21_logo_meta.png</texture><aspectratio>keep</aspectratio>
                             </control>
                         </control>
                         <control type="button">
@@ -390,8 +390,8 @@
                             <label>$INFO[Window(10000).Property(PlexKM.Info.Cine21BarDisplay)]</label>
                             <font>plexkm_small</font><textcolor>FFE8E8E8</textcolor><focusedcolor>FFE8E8E8</focusedcolor><disabledcolor>FFE8E8E8</disabledcolor>
                             <shadowcolor>99000000</shadowcolor><align>center</align><aligny>center</aligny><textoffsetx>5</textoffsetx><textoffsety>0</textoffsety>
-                            <texturefocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
-                            <texturenofocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
+                            <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
+                            <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.Cine21BarDisplay))</visible>
                         </control>
                         <control type="group">
@@ -402,15 +402,15 @@
                         <control type="group">
                             <width>86</width><height>32</height>
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.WatchaBarDisplay))</visible>
-                            <control type="image"><left>5</left><top>2</top><width>76</width><height>28</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/watcha/watcha_logo_meta_120x40.png</texture><aspectratio>keep</aspectratio></control>
+                            <control type="image"><left>5</left><top>2</top><width>76</width><height>28</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/watcha/watcha_logo_meta_120x40.png</texture><aspectratio>keep</aspectratio></control>
                         </control>
                         <control type="button">
                             <width min="18" max="320">auto</width><height>32</height>
                             <label>$INFO[Window(10000).Property(PlexKM.Info.WatchaBarDisplay)]</label>
                             <font>plexkm_small</font><textcolor>FFE8E8E8</textcolor><focusedcolor>FFE8E8E8</focusedcolor><disabledcolor>FFE8E8E8</disabledcolor>
                             <shadowcolor>99000000</shadowcolor><align>center</align><aligny>center</aligny><textoffsetx>5</textoffsetx><textoffsety>0</textoffsety>
-                            <texturefocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
-                            <texturenofocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
+                            <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
+                            <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.WatchaBarDisplay))</visible>
                         </control>
                         <control type="group">
@@ -421,15 +421,15 @@
                         <control type="group">
                             <width>58</width><height>32</height>
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.ImdbRating))</visible>
-                            <control type="image"><left>5</left><top>5</top><width>48</width><height>22</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/badges/imdb_badge.png</texture><aspectratio>keep</aspectratio></control>
+                            <control type="image"><left>5</left><top>5</top><width>48</width><height>22</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/badges/imdb_badge.png</texture><aspectratio>keep</aspectratio></control>
                         </control>
                         <control type="button">
                             <width min="22" max="88">auto</width><height>32</height>
                             <label>$INFO[Window(10000).Property(PlexKM.Info.ImdbRating)]</label>
                             <font>plexkm_small</font><textcolor>FFD4AF37</textcolor><focusedcolor>FFD4AF37</focusedcolor><disabledcolor>FFD4AF37</disabledcolor>
                             <shadowcolor>99000000</shadowcolor><align>center</align><aligny>center</aligny><textoffsetx>5</textoffsetx><textoffsety>0</textoffsety>
-                            <texturefocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
-                            <texturenofocus>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
+                            <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturefocus>
+                            <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/osd/plex/transparent.png</texturenofocus>
                             <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.ImdbRating))</visible>
                         </control>
                     </control>
@@ -509,7 +509,7 @@
                         <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.RemainingText))</visible>
                         <control type="group">
                             <width>30</width><height>34</height>
-                            <control type="image"><left>0</left><top>0</top><width>30</width><height>34</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/remaining_badge_left_r3.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>30</width><height>34</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/remaining_badge_left_r3.png</texture></control>
                             <control type="image"><left>5</left><top>7</top><width>20</width><height>20</height><texture>$INFO[Window(10000).Property(PlexKM.Info.RemainingIcon)]</texture><aspectratio>stretch</aspectratio></control>
                         </control>
                         <control type="button">
@@ -517,12 +517,12 @@
                             <label>$INFO[Window(10000).Property(PlexKM.Info.RemainingText)]</label>
                             <font>plexkm_home_remaining_small</font><textcolor>FFFFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor><disabledcolor>FFFFFFFF</disabledcolor>
                             <align>left</align><aligny>center</aligny><textoffsetx>0</textoffsetx>
-                            <texturefocus colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texturefocus>
-                            <texturenofocus colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texturenofocus>
+                            <texturefocus colordiffuse="FF000000">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texturefocus>
+                            <texturenofocus colordiffuse="FF000000">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texturenofocus>
                         </control>
                         <control type="group">
                             <width>10</width><height>34</height>
-                            <control type="image"><left>0</left><top>0</top><width>10</width><height>34</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/remaining_badge_right_r3.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>10</width><height>34</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/remaining_badge_right_r3.png</texture></control>
                         </control>
                     </control>
                 </control>
@@ -719,19 +719,19 @@
                     <control type="group">
                         <left>0</left><top>0</top><width>70</width><height>30</height>
                         <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.VideoResolutionLabel))</visible>
-                        <control type="image"><left>0</left><top>0</top><width>70</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>0</left><top>0</top><width>70</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                         <control type="label"><left>0</left><top>0</top><width>70</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Window(10000).Property(PlexKM.Info.VideoResolutionLabel)]</label></control>
                     </control>
                     <control type="group">
                         <left>82</left><top>0</top><width>118</width><height>30</height>
                         <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.AudioLabel))</visible>
-                        <control type="image"><left>0</left><top>0</top><width>118</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>0</left><top>0</top><width>118</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                         <control type="label"><left>0</left><top>0</top><width>118</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>♬ $INFO[Window(10000).Property(PlexKM.Info.AudioLabel)]</label></control>
                     </control>
                     <control type="group">
                         <left>214</left><top>0</top><width>166</width><height>30</height>
                         <visible>!String.IsEmpty(Window(10000).Property(PlexKM.Info.SubtitleLabel))</visible>
-                        <control type="image"><left>0</left><top>0</top><width>166</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>0</left><top>0</top><width>166</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                         <control type="label"><left>0</left><top>0</top><width>166</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>▭ $INFO[Window(10000).Property(PlexKM.Info.SubtitleLabel)]</label></control>
                     </control>
                 </control>
@@ -777,7 +777,7 @@
                                 <top>16</top>
                                 <width>248</width>
                                 <height>248</height>
-                                <texture diffuse="special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/cast/cast-circle-diffuse.png">$INFO[ListItem.Property(PlexKM.Cast.Thumb)]</texture>
+                                <texture diffuse="special://home/addons/plugin.video.km/resources/skins/Default/media/info/cast/cast-circle-diffuse.png">$INFO[ListItem.Property(PlexKM.Cast.Thumb)]</texture>
                                 <aspectratio align="center" aligny="center">keep</aspectratio>
                             </control>
                             <control type="label">
@@ -807,7 +807,7 @@
                                 <top>-7</top>
                                 <width>294</width>
                                 <height>294</height>
-                                <texture diffuse="special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/cast/cast-circle-diffuse.png">$INFO[ListItem.Property(PlexKM.Cast.Thumb)]</texture>
+                                <texture diffuse="special://home/addons/plugin.video.km/resources/skins/Default/media/info/cast/cast-circle-diffuse.png">$INFO[ListItem.Property(PlexKM.Cast.Thumb)]</texture>
                                 <aspectratio align="center" aligny="center">keep</aspectratio>
                             </control>
                             <control type="image">
@@ -815,7 +815,7 @@
                                 <top>0</top>
                                 <width>280</width>
                                 <height>280</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/cast/cast_focus_ring_white_280_thin.png</texture>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/cast/cast_focus_ring_white_280_thin.png</texture>
                                 <aspectratio align="center" aligny="center">keep</aspectratio>
                             </control>
                             <control type="label">
@@ -875,27 +875,27 @@
                         <onback>SetFocus(5001)</onback>
                         <preloaditems>2</preloaditems>
                         <itemlayout width="260" height="390">
-                            <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
                             <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><aspectratio>scale</aspectratio><texture background="true" fallback="$INFO[ListItem.Property(PlexKM.PosterFallbackArt)]">$INFO[ListItem.Art(poster)]</texture></control>
                             <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(PlexKM.PosterFallbackArtActive)]</texture><visible>!String.IsEmpty(ListItem.Property(PlexKM.PosterFallbackArtActive))</visible></control>
-                            <control type="image"><left>204</left><top>10</top><width>36</width><height>36</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>210</left><top>16</top><width>25</width><height>25</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>204</left><top>10</top><width>36</width><height>36</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>210</left><top>16</top><width>25</width><height>25</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                             <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                         </itemlayout>
                         <focusedlayout width="260" height="390">
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="FF111214">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="FF111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
                             <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><aspectratio>scale</aspectratio><texture background="true" fallback="$INFO[ListItem.Property(PlexKM.PosterFallbackArt)]">$INFO[ListItem.Art(poster)]</texture></control>
                             <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(PlexKM.PosterFallbackArtActive)]</texture><visible>!String.IsEmpty(ListItem.Property(PlexKM.PosterFallbackArtActive))</visible></control>
-                            <control type="image"><left>214</left><top>4</top><width>34</width><height>34</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>219</left><top>9</top><width>24</width><height>24</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>214</left><top>4</top><width>34</width><height>34</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>219</left><top>9</top><width>24</width><height>24</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                             <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>8</left><top>387</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>8</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>249</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>387</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>249</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
                         </focusedlayout>
                     </control>
                 </control>
@@ -933,27 +933,27 @@
                         <onback>SetFocus(5001)</onback>
                         <preloaditems>2</preloaditems>
                         <itemlayout width="260" height="390">
-                            <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
                             <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><aspectratio>scale</aspectratio><texture background="true" fallback="$INFO[ListItem.Property(PlexKM.PosterFallbackArt)]">$INFO[ListItem.Art(poster)]</texture></control>
                             <control type="image"><left>20</left><top>10</top><width>220</width><height>360</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(PlexKM.PosterFallbackArtActive)]</texture><visible>!String.IsEmpty(ListItem.Property(PlexKM.PosterFallbackArtActive))</visible></control>
-                            <control type="image"><left>204</left><top>10</top><width>36</width><height>36</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>210</left><top>16</top><width>25</width><height>25</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>204</left><top>10</top><width>36</width><height>36</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>210</left><top>16</top><width>25</width><height>25</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                             <control type="image"><left>35</left><top>354</top><width>190</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                         </itemlayout>
                         <focusedlayout width="260" height="390">
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="FF111214">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="FF111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><aspectratio>stretch</aspectratio></control>
                             <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><aspectratio>scale</aspectratio><texture background="true" fallback="$INFO[ListItem.Property(PlexKM.PosterFallbackArt)]">$INFO[ListItem.Art(poster)]</texture></control>
                             <control type="image"><left>8</left><top>0</top><width>244</width><height>390</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(PlexKM.PosterFallbackArtActive)]</texture><visible>!String.IsEmpty(ListItem.Property(PlexKM.PosterFallbackArtActive))</visible></control>
-                            <control type="image"><left>214</left><top>4</top><width>34</width><height>34</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>219</left><top>9</top><width>24</width><height>24</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>214</left><top>4</top><width>34</width><height>34</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture><colordiffuse>99000000</colordiffuse><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>219</left><top>9</top><width>24</width><height>24</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture><aspectratio>keep</aspectratio><visible>String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                            <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
                             <control type="image"><left>25</left><top>374</top><width>210</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>8</left><top>387</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>8</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
-                            <control type="image"><left>249</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>387</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>8</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
+                            <control type="image"><left>249</left><top>0</top><width>3</width><height>390</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture><colordiffuse>FFFFFFFF</colordiffuse></control>
                         </focusedlayout>
                     </control>
                 </control>

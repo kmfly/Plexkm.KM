@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="12990">
+    <defaultcontrol always="true">10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <coordinates><system>1</system><origin x="0" y="0" /></coordinates>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="D9000000">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+        </control>
+        <control type="group">
+            <left>460</left><top>185</top><width>1000</width><height>710</height>
+            <control type="image"><left>0</left><top>0</top><width>1000</width><height>710</height><texture colordiffuse="FF111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>1000</width><height>2</height><texture colordiffuse="88FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><bottom>0</bottom><width>1000</width><height>2</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>2</width><height>710</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><right>0</right><top>0</top><width>2</width><height>710</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label"><left>55</left><top>35</top><width>890</width><height>50</height><font>plexkm_home_row_title</font><label>Plex 토큰 인증</label><textcolor>FFFFFFFF</textcolor></control>
+            <control type="label"><left>55</left><top>92</top><width>890</width><height>38</height><font>plexkm_home_nav</font><label>휴대폰 또는 PC에서 QR코드를 열거나 아래 주소로 접속하세요.</label><textcolor>FFBDBDBD</textcolor><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>55</left><top>92</top><width>890</width><height>38</height><font>plexkm_home_nav</font><label>Plex 인증을 준비하고 있습니다.</label><textcolor>FFBDBDBD</textcolor><visible>!String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="image" id="20"><left>55</left><top>160</top><width>350</width><height>350</height><aspectratio>keep</aspectratio><texture background="true">$INFO[Window.Property(PKM.TokenImport.QR)]</texture><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>55</left><top>275</top><width>890</width><height>50</height><font>plexkm_home_row_title</font><label>인증번호를 가져오는 중입니다</label><textcolor>FFBDBDBD</textcolor><align>center</align><visible>!String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>55</left><top>335</top><width>890</width><height>38</height><font>plexkm_home_nav</font><label>잠시만 기다려주세요.</label><textcolor>FF8F8F8F</textcolor><align>center</align><visible>!String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>455</left><top>175</top><width>480</width><height>38</height><font>plexkm_home_nav</font><label>Plex 인증 주소</label><textcolor>FFBDBDBD</textcolor><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="textbox"><left>455</left><top>225</top><width>480</width><height>70</height><font>plexkm_home_nav</font><label>$INFO[Window.Property(PKM.TokenImport.URL)]</label><textcolor>FFFFFFFF</textcolor><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>455</left><top>320</top><width>480</width><height>38</height><font>plexkm_home_nav</font><label>인증번호</label><textcolor>FFBDBDBD</textcolor><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>455</left><top>365</top><width>480</width><height>70</height><font>font45</font><label>$INFO[Window.Property(PKM.TokenImport.Code)]</label><textcolor>FFFFB000</textcolor><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>55</left><top>545</top><width>890</width><height>38</height><font>plexkm_home_nav</font><label>Plex에서 연결을 완료하면 이 창이 자동으로 닫힙니다.</label><textcolor>FFBDBDBD</textcolor><align>center</align><visible>String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <control type="label"><left>55</left><top>545</top><width>890</width><height>38</height><font>plexkm_home_nav</font><label>Plex 인증 서버에 연결 중입니다.</label><textcolor>FF8F8F8F</textcolor><align>center</align><visible>!String.IsEqual(Window.Property(PKM.TokenImport.Ready),1)</visible></control>
+            <!-- v1692: token-auth cancel follows the same PKM action-button style. -->
+            <control type="group">
+                <left>350</left>
+                <top>615</top>
+                <width>300</width>
+                <height>58</height>
+                <control type="image"><left>0</left><top>0</top><width>300</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>56</top><width>300</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>0</top><width>2</width><height>58</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>298</left><top>0</top><width>2</width><height>58</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="group">
+                <left>350</left>
+                <top>615</top>
+                <width>300</width>
+                <height>58</height>
+                <visible>Control.HasFocus(10)</visible>
+                <control type="image"><left>0</left><top>0</top><width>300</width><height>58</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="button" id="10">
+                <left>350</left><top>615</top><width>300</width><height>58</height>
+                <font>plexkm_home_nav_focus</font><label>취소</label>
+                <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturefocus>
+                <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturenofocus>
+                <textcolor>AAFFFFFF</textcolor><focusedcolor>FF111111</focusedcolor>
+                <align>center</align><aligny>center</aligny>
+            </control>
+        </control>
+    </controls>
+</window>

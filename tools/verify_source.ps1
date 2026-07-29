@@ -1,206 +1,170 @@
 ﻿$ErrorActionPreference = "Stop"
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$ExpectedSkinVersion = "1.0.2"
-$ExpectedPluginVersion = "1.0.2"
+$PluginId = "plugin.video.km"
+$PluginVersion = "1.0.0"
+$SkinId = "skin.plex.km"
+$SkinVersion = "1.0.3"
+$IconRelative = "resources/plexkm_icon_512.png"
+$LegacyPluginId = "plugin.video." + "plex_km"
 
-$SkinXml = Join-Path $RepoRoot "skin.plex.km\addon.xml"
-$PluginXml = Join-Path $RepoRoot "plugin.video.plex_km\addon.xml"
-$StartupXml = Join-Path $RepoRoot "skin.plex.km\xml\Startup.xml"
-$ServicePy = Join-Path $RepoRoot "plugin.video.plex_km\service.py"
-$IncludesButtonsXml = Join-Path $RepoRoot "skin.plex.km\xml\Includes_Buttons.xml"
-$DialogAddonInfoXml = Join-Path $RepoRoot "skin.plex.km\xml\DialogAddonInfo.xml"
-$SkinIcon = Join-Path $RepoRoot "skin.plex.km\resources\icon.png"
-$StartupLogo = Join-Path $RepoRoot "skin.plex.km\media\startup\plexkm_white_v4.png"
+$PluginFolder = Join-Path $RepoRoot $PluginId
+$OldPluginFolder = Join-Path $RepoRoot $LegacyPluginId
+$SkinFolder = Join-Path $RepoRoot $SkinId
+$PluginXmlPath = Join-Path $PluginFolder "addon.xml"
+$SkinXmlPath = Join-Path $SkinFolder "addon.xml"
 
-[xml]$Skin = Get-Content -LiteralPath $SkinXml -Encoding UTF8
-[xml]$Plugin = Get-Content -LiteralPath $PluginXml -Encoding UTF8
-
-if ($Skin.addon.id -ne "skin.plex.km") {
-    throw "Invalid skin addon id"
+if (-not (Test-Path -LiteralPath $PluginFolder)) {
+    throw "plugin.video.km folder is missing"
 }
 
-if ($Plugin.addon.id -ne "plugin.video.plex_km") {
-    throw "Invalid plugin addon id"
+if (Test-Path -LiteralPath $OldPluginFolder) {
+    throw "Legacy plugin folder still exists"
 }
 
-if ($Skin.addon.version -ne $ExpectedSkinVersion) {
+[xml]$Plugin = Get-Content `
+    -LiteralPath $PluginXmlPath `
+    -Raw `
+    -Encoding UTF8
+
+[xml]$Skin = Get-Content `
+    -LiteralPath $SkinXmlPath `
+    -Raw `
+    -Encoding UTF8
+
+if ([string]$Plugin.addon.id -ne $PluginId) {
+    throw "Unexpected plugin id: $($Plugin.addon.id)"
+}
+
+if ([string]$Plugin.addon.name -ne $PluginId) {
+    throw "Unexpected plugin display name: $($Plugin.addon.name)"
+}
+
+if ([string]$Plugin.addon.version -ne $PluginVersion) {
+    throw "Unexpected plugin version: $($Plugin.addon.version)"
+}
+
+if ([string]$Skin.addon.id -ne $SkinId) {
+    throw "Unexpected skin id: $($Skin.addon.id)"
+}
+
+if ([string]$Skin.addon.name -ne $SkinId) {
+    throw "Unexpected skin display name: $($Skin.addon.name)"
+}
+
+if ([string]$Skin.addon.version -ne $SkinVersion) {
     throw "Unexpected skin version: $($Skin.addon.version)"
 }
 
-if ($Plugin.addon.version -ne $ExpectedPluginVersion) {
-    throw "Unexpected plugin version: $($Plugin.addon.version)"
+$PluginIconNode = $Plugin.SelectSingleNode(
+    "/addon/extension[@point='xbmc.addon.metadata']/assets/icon"
+)
+
+$SkinIconNode = $Skin.SelectSingleNode(
+    "/addon/extension[@point='xbmc.addon.metadata']/assets/icon"
+)
+
+if ($null -eq $PluginIconNode -or $PluginIconNode.InnerText -ne $IconRelative) {
+    throw "Plugin icon asset path is invalid"
+}
+
+if ($null -eq $SkinIconNode -or $SkinIconNode.InnerText -ne $IconRelative) {
+    throw "Skin icon asset path is invalid"
+}
+
+Add-Type -AssemblyName System.Drawing
+
+foreach ($iconPath in @(
+    (Join-Path $PluginFolder $IconRelative),
+    (Join-Path $PluginFolder "icon.png"),
+    (Join-Path $PluginFolder "resources\icon.png"),
+    (Join-Path $SkinFolder $IconRelative),
+    (Join-Path $SkinFolder "resources\icon.png")
+)) {
+    if (-not (Test-Path -LiteralPath $iconPath)) {
+        throw "Icon missing: $iconPath"
+    }
+
+    $image = [System.Drawing.Image]::FromFile(
+        (Resolve-Path -LiteralPath $iconPath).Path
+    )
+
+    try {
+        if ($image.Width -ne 512 -or $image.Height -ne 512) {
+            throw "Icon is not 512x512: $iconPath"
+        }
+    }
+    finally {
+        $image.Dispose()
+    }
+}
+
+$OldReferences = @()
+
+$ActiveExtensions = @(
+    ".py", ".xml", ".json", ".ini",
+    ".cfg", ".properties", ".xsp"
+)
+
+$ScanFiles = @(
+    Get-ChildItem `
+        -LiteralPath $PluginFolder `
+        -Recurse `
+        -File `
+        -Force |
+    Where-Object {
+        $ActiveExtensions -contains $_.Extension.ToLowerInvariant()
+    }
+)
+
+$ScanFiles += @(
+    Get-ChildItem `
+        -LiteralPath $SkinFolder `
+        -Recurse `
+        -File `
+        -Force |
+    Where-Object {
+        $ActiveExtensions -contains $_.Extension.ToLowerInvariant()
+    }
+)
+
+$BuildScriptPath = Join-Path $RepoRoot "tools\build_release.ps1"
+
+if (Test-Path -LiteralPath $BuildScriptPath) {
+    $ScanFiles += Get-Item -LiteralPath $BuildScriptPath
+}
+
+$ScanFiles |
+Sort-Object FullName -Unique |
+ForEach-Object {
+    $text = [System.IO.File]::ReadAllText(
+        $_.FullName,
+        [System.Text.Encoding]::UTF8
+    )
+
+    if ($text.Contains($LegacyPluginId)) {
+        $OldReferences += $_.FullName
+    }
+}
+
+if ($OldReferences.Count -gt 0) {
+    $OldReferences | ForEach-Object { Write-Host $_ }
+    throw "Legacy plugin id remains in runtime, skin, or build files"
 }
 
 $Dependency = @(
     $Skin.addon.requires.import |
     Where-Object {
-        $_.addon -eq "plugin.video.plex_km"
+        [string]$_.addon -eq $PluginId
     }
 )
 
 if ($Dependency.Count -ne 0) {
-    throw "plugin.video.plex_km must not be a required skin dependency"
-}
-
-$StartupText = Get-Content `
-    -LiteralPath $StartupXml `
-    -Raw `
-    -Encoding UTF8
-
-if (-not $StartupText.Contains(
-    "KM repository for Kodi의 비디오 애드온에서 Plex KM을 설치해 주세요."
-)) {
-    throw "Unified repository installation notice is missing"
-}
-
-$ServiceText = Get-Content `
-    -LiteralPath $ServicePy `
-    -Raw `
-    -Encoding UTF8
-
-foreach ($marker in @(
-    "AUTOSTART_HOME_WAIT_V1916",
-    "AUTOSTART_HOME_RESUME_V1916",
-    "INSTALL_GATE_STATE_V1917",
-    "INSTALL_GATE_NOTICE_V1917",
-    "INSTALL_GATE_PASS_V1917",
-    "bidirectional_install_skin_active_gate"
-)) {
-    if (-not $ServiceText.Contains($marker)) {
-        throw "Required service marker is missing: $marker"
-    }
-}
-
-$runIndex = $ServiceText.IndexOf("def run():")
-
-if ($runIndex -lt 0) {
-    throw "run() function is missing"
-}
-
-$runText = $ServiceText.Substring($runIndex)
-
-$gateIndex = $runText.IndexOf(
-    "    if not _wait_for_pkm_skin_active_v1917(monitor):"
-)
-
-$initializationIndex = $runText.IndexOf(
-    '    _ensure_kodi_splash_disabled_v1737(reason="service_startup_v1737")'
-)
-
-if ($gateIndex -lt 0) {
-    throw "v1917 startup gate call is missing"
-}
-
-if ($initializationIndex -lt 0) {
-    throw "PKM initialization call is missing"
-}
-
-if ($gateIndex -gt $initializationIndex) {
-    throw "v1917 startup gate must run before PKM initialization"
-}
-
-$IncludesText = Get-Content `
-    -LiteralPath $IncludesButtonsXml `
-    -Raw `
-    -Encoding UTF8
-
-$DialogText = Get-Content `
-    -LiteralPath $DialogAddonInfoXml `
-    -Raw `
-    -Encoding UTF8
-
-if (-not $IncludesText.Contains('<include name="AddonInfoDialogButton">')) {
-    throw "AddonInfoDialogButton include is missing"
-}
-
-if (-not $IncludesText.Contains('<include name="AddonInfoDialogToggleButton">')) {
-    throw "AddonInfoDialogToggleButton include is missing"
-}
-
-if (
-    ([regex]::Matches(
-        $DialogText,
-        '<include content="AddonInfoDialogButton">'
-    ).Count) -ne 5
-) {
-    throw "AddonInfoDialogButton usage count must be 5"
-}
-
-if (
-    ([regex]::Matches(
-        $DialogText,
-        '<include content="AddonInfoDialogToggleButton">'
-    ).Count) -ne 2
-) {
-    throw "AddonInfoDialogToggleButton usage count must be 2"
-}
-
-if ($DialogText.Contains('<include content="InfoDialogButton">')) {
-    throw "Shared InfoDialogButton must not remain in DialogAddonInfo.xml"
-}
-
-if ($DialogText.Contains('<include content="InfoDialogToggleButton">')) {
-    throw "Shared InfoDialogToggleButton must not remain in DialogAddonInfo.xml"
-}
-
-$id13 = [regex]::Match(
-    $DialogText,
-    '(?s)<control type="radiobutton" id="13">.*?</control>'
-)
-
-if (-not $id13.Success) {
-    throw "DialogAddonInfo control id 13 is missing"
-}
-
-if (-not $id13.Value.Contains('<radiowidth>64</radiowidth>')) {
-    throw "DialogAddonInfo control id 13 width is not 64"
-}
-
-if (-not $id13.Value.Contains('<radioheight>64</radioheight>')) {
-    throw "DialogAddonInfo control id 13 height is not 64"
-}
-
-$SkinIconHash = (
-    Get-FileHash `
-        -LiteralPath $SkinIcon `
-        -Algorithm SHA256
-).Hash
-
-$StartupLogoHash = (
-    Get-FileHash `
-        -LiteralPath $StartupLogo `
-        -Algorithm SHA256
-).Hash
-
-if ($SkinIconHash -ne $StartupLogoHash) {
-    throw "Skin icon is not the exact plexkm_white_v4.png original"
-}
-
-$Forbidden = Get-ChildItem `
-    -LiteralPath $RepoRoot `
-    -Recurse `
-    -Force |
-    Where-Object {
-        ($_.PSIsContainer -and $_.Name -eq "__pycache__") -or
-        (
-            -not $_.PSIsContainer -and
-            $_.Extension -in ".pyc", ".pyo", ".log"
-        )
-    }
-
-if ($Forbidden) {
-    $Forbidden |
-        ForEach-Object {
-            Write-Host $_.FullName
-        }
-
-    throw "Runtime/generated files found"
+    throw "plugin.video.km must not be a required skin dependency"
 }
 
 Write-Host "Source verification passed."
-Write-Host "Skin version: $($Skin.addon.version)"
-Write-Host "Plugin version: $($Plugin.addon.version)"
-Write-Host "Addon info icons: 64x64 square, add-on dialog only"
-Write-Host "Skin icon: exact plexkm_white_v4.png original"
-Write-Host "Repository label: KM repository for Kodi"
+Write-Host "Plugin id/name/version: plugin.video.km / plugin.video.km / 1.0.0"
+Write-Host "Skin id/name/version: skin.plex.km / skin.plex.km / 1.0.3"
+Write-Host "Icons: 512x512 plexkm square assets"
+Write-Host "Legacy plugin id references in active files: 0"

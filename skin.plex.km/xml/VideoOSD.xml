@@ -15143,8 +15143,8 @@
 						<texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
 						<onclick>noop</onclick>
 						<onup>602</onup><ondown>602</ondown>
-						<onleft>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,dir=back,dynamic=1,source=videoosd_seekbar_left,use_videoosd=1)</onleft>
-						<onright>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,dir=fwd,dynamic=1,source=videoosd_seekbar_right,use_videoosd=1)</onright>
+						<onleft>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,dir=back,dynamic=1,source=videoosd_seekbar_left,use_videoosd=1)</onleft>
+						<onright>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,dir=fwd,dynamic=1,source=videoosd_seekbar_right,use_videoosd=1)</onright>
 						<visible>Player.SeekEnabled</visible>
 					</control>
 					<!-- v1386 static PNG marker. 1001 fixed positions, selected by high-resolution NibIndex. -->
@@ -20185,7 +20185,7 @@
 			<control type="button" id="612">
 				<left>95</left><top>930</top><width>58</width><height>58</height><label></label><font></font>
 				<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=subtitle_select)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/default.py,action=subtitle_select)</onclick>
 				<onleft>614</onleft><onright>613</onright><onup>87</onup><ondown>noop</ondown>
 				<visible>VideoPlayer.HasSubtitles</visible>
 			</control>
@@ -20196,7 +20196,7 @@
 			<control type="button" id="613">
 				<left>172</left><top>930</top><width>58</width><height>58</height><label></label><font></font>
 				<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=audio_select)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/default.py,action=audio_select)</onclick>
 				<onleft condition="VideoPlayer.HasSubtitles">612</onleft><onleft condition="!VideoPlayer.HasSubtitles">614</onleft><onright condition="!String.IsEmpty(VideoPlayer.VideoResolution)">611</onright><onright condition="String.IsEmpty(VideoPlayer.VideoResolution)">615</onright><onup>87</onup><ondown>noop</ondown>
 			</control>
 			<control type="image"><left>172</left><top>930</top><width>58</width><height>58</height><texture>osd/plex_player/audio_normal.png</texture><visible>!Control.HasFocus(613)</visible></control>
@@ -20207,7 +20207,7 @@
 			<control type="button" id="611">
 				<left>249</left><top>930</top><width>58</width><height>58</height><label></label><font></font>
 				<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=video_stream_info)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/default.py,action=video_stream_info)</onclick>
 				<onleft>613</onleft><onright>615</onright><onup>87</onup><ondown>noop</ondown>
 				<visible>!String.IsEmpty(VideoPlayer.VideoResolution)</visible>
 			</control>
@@ -20241,14 +20241,14 @@
 			<control type="button" id="615">
 				<left>326</left><top>930</top><width>58</width><height>58</height><label></label><font></font>
 				<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=video_select)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/default.py,action=video_select)</onclick>
 				<onleft condition="!String.IsEmpty(VideoPlayer.VideoResolution)">611</onleft><onleft condition="String.IsEmpty(VideoPlayer.VideoResolution)">613</onleft><onright>620</onright><onup>87</onup><ondown>noop</ondown>
 			</control>
 			<control type="image"><left>326</left><top>930</top><width>58</width><height>58</height><texture>osd/plex_player/video_normal.png</texture><visible>!Control.HasFocus(615)</visible></control>
 			<control type="image"><left>317</left><top>921</top><width>76</width><height>76</height><texture>osd/plex_player/video_focused.png</texture><visible>Control.HasFocus(615)</visible></control>
 
 			<!-- v1011: centered Plex control row. No centerleft+left mixed coordinates. -->
-			<!-- v1460: Seek side selector is split correctly: skin.plex.km draws the side buttons and icon assets; plugin.video.plex_km only sets StepMenu* properties and executes Kodi native Seek(seconds). -->
+			<!-- v1460: Seek side selector is split correctly: skin.plex.km draws the side buttons and icon assets; plugin.video.km only sets StepMenu* properties and executes Kodi native Seek(seconds). -->
 			<!-- v1449: cache button removed. Playback/pause/seek pre-read linearly to EOF. Seek icons use +30s/-30s/+10s/-10s and align with the play button row.
 			     v1481: main seek/play centers are verified equal: back=125, play=261, fwd=397 inside this 660px group, center gap=136px each. -->
 			<control type="group">
@@ -20268,7 +20268,7 @@
 				<control type="button" id="620">
 					<left>89</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,dir=back,dynamic=1,source=videoosd_button_back,use_videoosd=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,dir=back,dynamic=1,source=videoosd_button_back,use_videoosd=1)</onclick>
 					<onleft condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)">630</onleft><onleft condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)">632</onleft><onleft condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)">634</onleft><onleft>615</onleft><onright>602</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled</visible>
 				</control>
@@ -20292,7 +20292,7 @@
 				<control type="button" id="630">
 					<left>1</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-20,source=videoosd_step_menu_back20,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-20,source=videoosd_step_menu_back20,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>631</onleft><onright>620</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)</visible>
 				</control>
@@ -20303,7 +20303,7 @@
 				<control type="button" id="631">
 					<left>-93</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-30,source=videoosd_step_menu_back30,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-30,source=videoosd_step_menu_back30,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>613</onleft><onright>630</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)</visible>
 				</control>
@@ -20316,7 +20316,7 @@
 				<control type="button" id="632">
 					<left>1</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-10,source=videoosd_step_menu_back10,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-10,source=videoosd_step_menu_back10,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>633</onleft><onright>620</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)</visible>
 				</control>
@@ -20327,7 +20327,7 @@
 				<control type="button" id="633">
 					<left>-93</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-30,source=videoosd_step_menu_back30,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-30,source=videoosd_step_menu_back30,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>613</onleft><onright>632</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)</visible>
 				</control>
@@ -20340,7 +20340,7 @@
 				<control type="button" id="634">
 					<left>1</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-10,source=videoosd_step_menu_back10,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-10,source=videoosd_step_menu_back10,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>635</onleft><onright>620</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)</visible>
 				</control>
@@ -20351,7 +20351,7 @@
 				<control type="button" id="635">
 					<left>-93</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=-20,source=videoosd_step_menu_back20,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=-20,source=videoosd_step_menu_back20,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>613</onleft><onright>634</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),back) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)</visible>
 				</control>
@@ -20377,7 +20377,7 @@
 				<control type="button" id="621">
 					<left>361</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,dir=fwd,dynamic=1,source=videoosd_button_fwd,use_videoosd=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,dir=fwd,dynamic=1,source=videoosd_button_fwd,use_videoosd=1)</onclick>
 					<onleft>602</onleft><onright condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)">636</onright><onright condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)">638</onright><onright condition="String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)">640</onright><onright>614</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled</visible>
 				</control>
@@ -20400,7 +20400,7 @@
 				<control type="button" id="636">
 					<left>455</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=20,source=videoosd_step_menu_fwd20,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=20,source=videoosd_step_menu_fwd20,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>621</onleft><onright>637</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)</visible>
 				</control>
@@ -20411,7 +20411,7 @@
 				<control type="button" id="637">
 					<left>549</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=30,source=videoosd_step_menu_fwd30,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=30,source=videoosd_step_menu_fwd30,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>636</onleft><onright>614</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),10)</visible>
 				</control>
@@ -20424,7 +20424,7 @@
 				<control type="button" id="638">
 					<left>455</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=10,source=videoosd_step_menu_fwd10,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=10,source=videoosd_step_menu_fwd10,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>621</onleft><onright>639</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)</visible>
 				</control>
@@ -20435,7 +20435,7 @@
 				<control type="button" id="639">
 					<left>549</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=30,source=videoosd_step_menu_fwd30,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=30,source=videoosd_step_menu_fwd30,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>638</onleft><onright>614</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),20)</visible>
 				</control>
@@ -20448,7 +20448,7 @@
 				<control type="button" id="640">
 					<left>455</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=10,source=videoosd_step_menu_fwd10,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=10,source=videoosd_step_menu_fwd10,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>621</onleft><onright>641</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)</visible>
 				</control>
@@ -20459,7 +20459,7 @@
 				<control type="button" id="641">
 					<left>549</left><top>10</top><width>72</width><height>72</height><label></label><font></font>
 					<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-					<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_seek_quick_entry.py,delta=20,source=videoosd_step_menu_fwd20,use_videoosd=1,hide_step_menu=1)</onclick>
+					<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_seek_quick_entry.py,delta=20,source=videoosd_step_menu_fwd20,use_videoosd=1,hide_step_menu=1)</onclick>
 					<onleft>640</onleft><onright>614</onright><onup>87</onup><ondown>noop</ondown>
 					<visible>Player.SeekEnabled + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuVisible),1) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuDir),fwd) + String.IsEqual(Window(home).Property(PlexKM.SeekQuick.StepMenuCurrentSec),30)</visible>
 				</control>
@@ -20475,7 +20475,7 @@
 			<control type="button" id="614">
 				<right>110</right><top>930</top><width>58</width><height>58</height><label></label><font></font>
 				<texturefocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturefocus><texturenofocus colordiffuse="00FFFFFF">osd/plex_player/white.png</texturenofocus>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_video_mode_cycle_entry.py)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_video_mode_cycle_entry.py)</onclick>
 				<onleft>621</onleft><onright condition="VideoPlayer.HasSubtitles">612</onright><onright condition="!VideoPlayer.HasSubtitles">613</onright><onup>87</onup><ondown>noop</ondown>
 			</control>
 			<control type="image"><right>110</right><top>930</top><width>58</width><height>58</height><texture>osd/plex_player/screen_mode_normal.png</texture><visible>!Control.HasFocus(614)</visible></control>

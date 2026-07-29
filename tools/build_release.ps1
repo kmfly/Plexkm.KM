@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Stop"
 
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -113,7 +113,7 @@ function New-AddonZip([string]$AddonId) {
     Write-Host "Created: $ZipPath"
 }
 
-New-AddonZip "plugin.video.plex_km"
+New-AddonZip "plugin.video.km"
 New-AddonZip "skin.plex.km"
 
 Write-Host "Build complete."

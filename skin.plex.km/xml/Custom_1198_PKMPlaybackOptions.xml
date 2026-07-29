@@ -110,7 +110,7 @@
 				<onup>11983</onup>
 				<ondown>11983</ondown>
 				<onclick>Dialog.Close(1198)</onclick>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=video_select)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/default.py,action=video_select)</onclick>
 			</control>
 
 			<control type="button" id="11984">

@@ -62,7 +62,7 @@
 				<onright>11101</onright>
 				<onup>11100</onup>
 				<ondown>11100</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,rew8)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,rew8)</onclick>
 			</control>
 			<control type="image">
 				<left>250</left>
@@ -123,7 +123,7 @@
 				<onright>11102</onright>
 				<onup>11101</onup>
 				<ondown>11101</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,rew8)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,rew8)</onclick>
 			</control>
 			<control type="image">
 				<left>375</left>
@@ -184,7 +184,7 @@
 				<onright>11103</onright>
 				<onup>11102</onup>
 				<ondown>11102</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,rew2)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,rew2)</onclick>
 			</control>
 			<control type="image">
 				<left>520</left>
@@ -245,7 +245,7 @@
 				<onright>11104</onright>
 				<onup>11103</onup>
 				<ondown>11103</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,0.8)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,0.8)</onclick>
 			</control>
 			<control type="image">
 				<left>675</left>
@@ -306,7 +306,7 @@
 				<onright>11105</onright>
 				<onup>11104</onup>
 				<ondown>11104</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,1)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,1)</onclick>
 			</control>
 			<control type="image">
 				<left>830</left>
@@ -367,7 +367,7 @@
 				<onright>11106</onright>
 				<onup>11105</onup>
 				<ondown>11105</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,1.2)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,1.2)</onclick>
 			</control>
 			<control type="image">
 				<left>985</left>
@@ -428,7 +428,7 @@
 				<onright>11107</onright>
 				<onup>11106</onup>
 				<ondown>11106</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,1.5)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,1.5)</onclick>
 			</control>
 			<control type="image">
 				<left>1140</left>
@@ -489,7 +489,7 @@
 				<onright>11108</onright>
 				<onup>11107</onup>
 				<ondown>11107</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,1.75)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,1.75)</onclick>
 			</control>
 			<control type="image">
 				<left>1295</left>
@@ -550,7 +550,7 @@
 				<onright>11109</onright>
 				<onup>11108</onup>
 				<ondown>11108</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,ff2)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,ff2)</onclick>
 			</control>
 			<control type="image">
 				<left>1470</left>
@@ -611,7 +611,7 @@
 				<onright>11110</onright>
 				<onup>11109</onup>
 				<ondown>11109</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,ff8)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,ff8)</onclick>
 			</control>
 			<control type="image">
 				<left>1615</left>
@@ -672,7 +672,7 @@
 				<onright>11100</onright>
 				<onup>11110</onup>
 				<ondown>11110</ondown>
-				<onclick>RunScript(special://home/addons/plugin.video.plex_km/resources/lib/pkm_playback_speed.py,ff8)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.km/resources/lib/pkm_playback_speed.py,ff8)</onclick>
 			</control>
 			<control type="image">
 				<left>1745</left>

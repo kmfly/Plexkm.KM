@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="13032">
+    <defaultcontrol always="true">300</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <coordinates>
+        <system>1</system>
+        <posx>0</posx>
+        <posy>0</posy>
+    </coordinates>
+    <controls>
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>100%</width>
+            <height>100%</height>
+            <texture colordiffuse="F0111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture>
+        </control>
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>100%</width>
+            <height>100%</height>
+            <texture colordiffuse="AA202123">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+        </control>
+
+        <control type="group">
+            <left>520</left>
+            <top>300</top>
+            <width>880</width>
+            <height>430</height>
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>880</width>
+                <height>430</height>
+                <texture colordiffuse="FA050607">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/black.png</texture>
+            </control>
+            <control type="image"><left>0</left><top>0</top><width>880</width><height>1</height><texture colordiffuse="66FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>1</width><height>430</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><right>0</right><top>0</top><width>1</width><height>430</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><bottom>0</bottom><width>880</width><height>1</height><texture colordiffuse="55FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+
+            <control type="label">
+                <left>46</left>
+                <top>30</top>
+                <width>570</width>
+                <height>58</height>
+                <font>plexkm_home_row_title</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.Title)]</label>
+            </control>
+            <control type="label">
+                <right>46</right>
+                <top>46</top>
+                <width>260</width>
+                <height>34</height>
+                <font>plexkm_home_meta</font>
+                <textcolor>90FFFFFF</textcolor>
+                <align>right</align>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.ActionHint)]</label>
+            </control>
+            <control type="image">
+                <left>46</left>
+                <top>100</top>
+                <width>788</width>
+                <height>2</height>
+                <texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+
+            <control type="label">
+                <left>46</left>
+                <top>136</top>
+                <width>788</width>
+                <height>42</height>
+                <font>plexkm_home_nav_focus</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.Line1)]</label>
+            </control>
+            <control type="label">
+                <left>46</left>
+                <top>180</top>
+                <width>788</width>
+                <height>40</height>
+                <font>plexkm_home_nav</font>
+                <textcolor>DDFFFFFF</textcolor>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.Line2)]</label>
+            </control>
+            <control type="label">
+                <left>46</left>
+                <top>218</top>
+                <width>788</width>
+                <height>34</height>
+                <font>plexkm_home_meta</font>
+                <textcolor>90FFFFFF</textcolor>
+                <aligny>center</aligny>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.Line3)]</label>
+            </control>
+
+            <control type="image">
+                <left>46</left>
+                <top>270</top>
+                <width>788</width>
+                <height>12</height>
+                <texture colordiffuse="33FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="progress" id="20">
+                <left>46</left>
+                <top>270</top>
+                <width>788</width>
+                <height>12</height>
+                <texturebg border="2" colordiffuse="33FFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/home/progress/progress_bg.png</texturebg>
+                <midtexture border="2" colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/home/progress/progress_fill.png</midtexture>
+                <lefttexture></lefttexture>
+                <righttexture></righttexture>
+                <overlaytexture></overlaytexture>
+            </control>
+            <control type="label">
+                <right>46</right>
+                <top>292</top>
+                <width>160</width>
+                <height>30</height>
+                <font>plexkm_home_meta</font>
+                <textcolor>90FFFFFF</textcolor>
+                <align>right</align>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.Percent)]%</label>
+            </control>
+
+            <!-- v1692: complete white box + solid PKM-gold focus bar. -->
+            <control type="group">
+                <left>350</left>
+                <top>340</top>
+                <width>180</width>
+                <height>58</height>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>56</top><width>180</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>0</top><width>2</width><height>58</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>178</left><top>0</top><width>2</width><height>58</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="group">
+                <left>350</left>
+                <top>340</top>
+                <width>180</width>
+                <height>58</height>
+                <visible>Control.HasFocus(300)</visible>
+                <control type="image"><left>0</left><top>0</top><width>180</width><height>58</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            </control>
+            <control type="button" id="300">
+                <left>350</left>
+                <top>340</top>
+                <width>180</width>
+                <height>58</height>
+                <font>plexkm_home_nav_focus</font>
+                <textcolor>AAFFFFFF</textcolor>
+                <focusedcolor>FF111111</focusedcolor>
+                <align>center</align>
+                <aligny>center</aligny>
+                <texturefocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturefocus>
+                <texturenofocus>special://home/addons/plugin.video.km/resources/skins/Default/media/search/keyboard/transparent.png</texturenofocus>
+                <label>$INFO[Window(10000).Property(PlexKM.Sync.ButtonLabel)]</label>
+            </control>
+        </control>
+    </controls>
+</window>

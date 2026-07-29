@@ -1,5 +1,15 @@
 # Changelog
 
+## ID migration - 2026-07-29
+
+- 플러그인 ID와 표시명을 plugin.video.plex_km에서 plugin.video.km로 교체
+- 플러그인 버전을 새 ID 기준 1.0.0으로 시작
+- 플러그인 ZIP 이름을 plugin.video.km-1.0.0.zip으로 통일
+- 스킨 표시명을 skin.plex.km로 통일하고 버전을 1.0.3으로 갱신
+- 애드온 아이콘을 512×512 검정 배경의 고해상도 plexkm 로고로 교체
+- Kodi 아이콘 캐시를 피하도록 새 asset 경로 resources/plexkm_icon_512.png 사용
+- 통합 저장소 이름을 KM repository for Kodi으로 유지
+
 ## 1.0.2 - 2026-07-29
 
 - 플러그인과 스킨의 설치 순서에 관계없이 안전하게 대기하는 양방향 설치 게이트 적용
@@ -20,7 +30,7 @@
 
 ## 1.0.1 - 2026-07-29
 
-- 스킨의 `plugin.video.plex_km` 필수 의존성을 제거
+- 스킨의 `plugin.video.km` 필수 의존성을 제거
 - 설치 순서를 `스킨 설치 및 전환 → 플러그인 수동 설치`로 변경
 - 플러그인이 없을 때 Plexkm.KM 저장소의 비디오 애드온에서 설치하도록 안내
 - 플러그인 설치 대화상자가 닫힐 때까지 PKM 홈 자동 시작을 대기하도록 수정
@@ -30,5 +40,5 @@
 
 - Plexkm.KM 최초 GitHub 공개 기준
 - 스킨과 플러그인 공개 버전을 1.0.0으로 정리
-- 스킨에서 `plugin.video.plex_km` 1.0.0 이상을 필수 의존성으로 선언
+- 스킨에서 `plugin.video.km` 1.0.0 이상을 필수 의존성으로 선언
 - 기존 플러그인 미설치 알림 안전장치 유지

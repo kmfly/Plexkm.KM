@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="11990">
+    <coordinates>
+        <system>1</system>
+    </coordinates>
+    <controls>
+        <control type="group">
+            <left>150</left>
+            <top>0</top>
+            <width>1770</width>
+            <height>100%</height>
+
+            <control type="image">
+                <left>0</left><top>0</top><width>1770</width><height>100%</height>
+                <texture colordiffuse="FF101010">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+            </control>
+            <control type="group">
+                <left>170</left><top>12</top><width>1550</width><height>96</height>
+                <control type="label"><left>0</left><top>0</top><width>700</width><height>38</height><font>plexkm_font14_title</font><textcolor>white</textcolor><shadowcolor>text_shadow</shadowcolor><label>$INFO[Window(Home).Property(PlexKM.LastSectionTitle)]</label></control>
+                <control type="label"><left>0</left><top>36</top><width>500</width><height>28</height><font>plexkm_font12</font><textcolor>grey</textcolor><label>Plex Library</label></control>
+                <control type="label"><left>0</left><top>66</top><width>130</width><height>30</height><font>plexkm_font12</font><textcolor>white</textcolor><label>전체</label></control>
+                <control type="label"><left>80</left><top>66</top><width>180</width><height>30</height><font>plexkm_font12</font><textcolor>white</textcolor><label>추가된 날짜별로</label></control>
+            </control>
+            <control type="panel" id="9500">
+                <left>170</left><top>126</top><width>1540</width><height>865</height>
+                <onleft>Back</onleft>
+                <orientation>vertical</orientation><movement>4</movement><pagecontrol>9501</pagecontrol>
+                <scrolltime tween="cubic" easing="out">300</scrolltime><preloaditems>2</preloaditems>
+                <itemlayout width="190" height="335">
+                    <control type="group"><width>180</width><height>330</height>
+                        <control type="image">
+                            <left>4</left>
+                            <top>4</top>
+                            <width>158</width>
+                            <height>242</height>
+                            <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+                            <aspectratio>stretch</aspectratio>
+                        </control>
+                        <control type="image"><left>4</left><top>4</top><width>158</width><height>242</height><texture background="true" fallback="special://home/addons/plugin.video.km/resources/skins/Default/media/common/defaults/DefaultMovies.png">$INFO[ListItem.Art(poster)]</texture><aspectratio>scale</aspectratio></control>
+                        <control type="image"><left>17</left><top>224</top><width>132</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                        <control type="image"><left>17</left><top>224</top><width>132</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                        <control type="image"><left>4</left><top>4</top><width>158</width><height>242</height><texture background="true" fallback="special://home/addons/plugin.video.km/resources/skins/Default/media/common/defaults/DefaultMovies.png">$INFO[ListItem.Icon]</texture><aspectratio>scale</aspectratio><visible>String.IsEmpty(ListItem.Art(poster))</visible></control>
+                        <control type="label"><left>4</left><top>260</top><width>160</width><height>26</height><font>plexkm_font12</font><textcolor>white</textcolor><shadowcolor>text_shadow</shadowcolor><label>$INFO[ListItem.Label]</label></control>
+                        <control type="label"><left>4</left><top>286</top><width>160</width><height>24</height><font>plexkm_font11</font><textcolor>grey</textcolor><shadowcolor>text_shadow</shadowcolor><label>$INFO[ListItem.Year]</label></control>
+                    </control>
+                </itemlayout>
+                <focusedlayout width="190" height="335">
+                    <control type="group"><depth>DepthContentPopout</depth>
+                        <!-- PKM common poster focus: centered static enlarge with thin white outline. -->
+                        <control type="image">
+                            <left>-4</left>
+                            <top>-8</top>
+                            <width>174</width>
+                            <height>266</height>
+                            <texture colordiffuse="FF111214">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+                            <aspectratio>stretch</aspectratio>
+                        </control>
+                        <control type="image">
+                            <left>-4</left>
+                            <top>-8</top>
+                            <width>174</width>
+                            <height>266</height>
+                            <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
+                            <aspectratio>stretch</aspectratio>
+                        </control>
+                        <control type="image"><left>-4</left><top>-8</top><width>174</width><height>266</height><texture background="true" fallback="special://home/addons/plugin.video.km/resources/skins/Default/media/common/defaults/DefaultMovies.png">$INFO[ListItem.Art(poster)]</texture><aspectratio>scale</aspectratio></control>
+                        <control type="image"><left>12</left><top>238</top><width>142</width><height>10</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                        <control type="image"><left>12</left><top>238</top><width>142</width><height>10</height><texture>$INFO[ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)]</texture><aspectratio>stretch</aspectratio><visible>Integer.IsGreater(ListItem.Property(PlexKM.ResumePercent),0) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible></control>
+                        <control type="image"><left>-4</left><top>-8</top><width>174</width><height>266</height><texture background="true" fallback="special://home/addons/plugin.video.km/resources/skins/Default/media/common/defaults/DefaultMovies.png">$INFO[ListItem.Icon]</texture><aspectratio>scale</aspectratio><visible>String.IsEmpty(ListItem.Art(poster))</visible></control>
+                        <control type="image"><left>-4</left><top>-8</top><width>174</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>-4</left><top>256</top><width>174</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>-4</left><top>-8</top><width>2</width><height>266</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="image"><left>168</left><top>-8</top><width>2</width><height>266</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                        <control type="label"><left>-4</left><top>266</top><width>178</width><height>26</height><font>plexkm_font12</font><textcolor>white</textcolor><shadowcolor>text_shadow</shadowcolor><label>$INFO[ListItem.Label]</label></control>
+                        <control type="label"><left>-4</left><top>292</top><width>178</width><height>24</height><font>plexkm_font11</font><textcolor>grey</textcolor><shadowcolor>text_shadow</shadowcolor><label>$INFO[ListItem.Year]</label></control>
+                    </control>
+                </focusedlayout>
+            </control>
+            <control type="scrollbar" id="9501"><left>1720</left><top>126</top><width>12</width><height>865</height><orientation>vertical</orientation><visible>Control.IsVisible(9500)</visible></control>
+        </control>
+    </controls>
+</window>

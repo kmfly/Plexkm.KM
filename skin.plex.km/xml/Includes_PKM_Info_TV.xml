@@ -64,7 +64,7 @@
                         <itemlayout width="260" height="410">
                             <control type="image">
                                 <left>20</left><top>10</top><width>220</width><height>330</height>
-                                <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <aspectratio>stretch</aspectratio>
                             </control>
                             <control type="image">
@@ -80,14 +80,14 @@
                             </control>
                             <control type="image">
                                 <left>72</left><top>398</top><width>116</width><height>4</height>
-                                <texture colordiffuse="FFFFC400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="FFFFC400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <visible>String.IsEqual(ListItem.Property(PlexKM.IsSelected),1)</visible>
                             </control>
                         </itemlayout>
                         <focusedlayout width="260" height="410">
                             <control type="image">
                                 <left>8</left><top>0</top><width>244</width><height>366</height>
-                                <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="2EFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <aspectratio>stretch</aspectratio>
                             </control>
                             <control type="image">
@@ -95,10 +95,10 @@
                                 <texture background="true" fallback="$INFO[ListItem.Property(PlexKM.SeasonShowThumb)]">$INFO[ListItem.Property(PlexKM.SeasonFinalArt)]</texture>
                                 <aspectratio>scale</aspectratio>
                             </control>
-                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>8</left><top>363</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>8</left><top>0</top><width>3</width><height>366</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>249</left><top>0</top><width>3</width><height>366</height><texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>8</left><top>0</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>8</left><top>363</top><width>244</width><height>3</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>8</left><top>0</top><width>3</width><height>366</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>249</left><top>0</top><width>3</width><height>366</height><texture>special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label">
                                 <left>8</left><top>366</top><width>244</width><height>42</height>
                                 <label>$INFO[ListItem.Label]</label>
@@ -107,7 +107,7 @@
                             </control>
                             <control type="image">
                                 <left>72</left><top>406</top><width>116</width><height>4</height>
-                                <texture colordiffuse="FFFFC400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="FFFFC400">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <visible>String.IsEqual(ListItem.Property(PlexKM.IsSelected),1)</visible>
                             </control>
                         </focusedlayout>
@@ -164,7 +164,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>330</left><top>18</top><width>48</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -178,7 +178,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>306</left><top>18</top><width>72</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -192,7 +192,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>292</left><top>18</top><width>86</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -206,12 +206,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>316</left><top>18</top><width>62</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>313</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -225,12 +225,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>302</left><top>18</top><width>76</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>299</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -244,12 +244,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>276</left><top>18</top><width>102</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>283</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -262,7 +262,7 @@
                             <!-- v551: normal episode progress moved slightly upward from the bottom for cleaner spacing. -->
                             <control type="image">
                                 <left>25</left><top>198</top><width>350</width><height>10</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture>
                                 <aspectratio>keep</aspectratio>
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible>
                             </control>
@@ -276,17 +276,17 @@
                                  Do not wrap the second condition argument in $INFO[]; Kodi treats it as literal/empty here and dims every episode. -->
                             <control type="image">
                                 <left>22</left><top>14</top><width>356</width><height>208</height>
-                                <texture colordiffuse="E0000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="E0000000">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <aspectratio>stretch</aspectratio>
                                 <visible>[Control.HasFocus(5721) | Control.HasFocus(5724)] + !String.IsEmpty(Container(5712).ListItem.Property(PlexKM.RatingKey)) + !String.IsEqual(ListItem.Property(PlexKM.RatingKey),Container(5712).ListItem.Property(PlexKM.RatingKey))</visible>
                             </control>
                         </itemlayout>
                         <focusedlayout width="400" height="250">
                             <!-- v481: keep true center expansion, reduce focused white border from 4px to 2px without changing thumb size. -->
-                            <control type="image"><left>2</left><top>2</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>2</left><top>232</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>2</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>396</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>2</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>232</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>396</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="image">
                                 <left>4</left>
                                 <top>4</top>
@@ -307,7 +307,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>348</left><top>8</top><width>48</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -321,7 +321,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>324</left><top>8</top><width>72</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -335,7 +335,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>310</left><top>8</top><width>86</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -349,12 +349,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>334</left><top>8</top><width>62</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>331</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -368,12 +368,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>320</left><top>8</top><width>76</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>317</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -387,12 +387,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>294</left><top>8</top><width>102</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>301</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -405,7 +405,7 @@
                             <!-- v551: focused episode progress moved slightly upward from the bottom for cleaner spacing. -->
                             <control type="image">
                                 <left>15</left><top>208</top><width>370</width><height>10</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_370x10.png</texture>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_370x10.png</texture>
                                 <aspectratio>keep</aspectratio>
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.ResumeProgressTexture370x10Exact)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible>
                             </control>
@@ -459,7 +459,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>330</left><top>18</top><width>48</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -473,7 +473,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>306</left><top>18</top><width>72</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -487,7 +487,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>292</left><top>18</top><width>86</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -501,12 +501,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>316</left><top>18</top><width>62</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>313</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -520,12 +520,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>302</left><top>18</top><width>76</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>299</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -539,12 +539,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>276</left><top>18</top><width>102</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>283</left><top>23</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -557,7 +557,7 @@
                             <!-- v551: normal episode progress moved slightly upward from the bottom for cleaner spacing. -->
                             <control type="image">
                                 <left>25</left><top>198</top><width>350</width><height>10</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_350x10.png</texture>
                                 <aspectratio>keep</aspectratio>
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.ResumeProgressTexture350x10Exact)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible>
                             </control>
@@ -571,17 +571,17 @@
                                  Do not wrap the second condition argument in $INFO[]; Kodi treats it as literal/empty here and dims every episode. -->
                             <control type="image">
                                 <left>22</left><top>14</top><width>356</width><height>208</height>
-                                <texture colordiffuse="E0000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                <texture colordiffuse="E0000000">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                 <aspectratio>stretch</aspectratio>
                                 <visible>[Control.HasFocus(5721) | Control.HasFocus(5724)] + !String.IsEmpty(Container(5712).ListItem.Property(PlexKM.RatingKey)) + !String.IsEqual(ListItem.Property(PlexKM.RatingKey),Container(5712).ListItem.Property(PlexKM.RatingKey))</visible>
                             </control>
                         </itemlayout>
                         <focusedlayout width="400" height="250">
                             <!-- v481: keep true center expansion, reduce focused white border from 4px to 2px without changing thumb size. -->
-                            <control type="image"><left>2</left><top>2</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>2</left><top>232</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>2</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
-                            <control type="image"><left>396</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>2</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>232</top><width>396</width><height>2</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>2</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>396</left><top>2</top><width>2</width><height>232</height><texture colordiffuse="FFFFFFFF">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="image">
                                 <left>4</left>
                                 <top>4</top>
@@ -602,7 +602,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>348</left><top>8</top><width>48</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -616,7 +616,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>324</left><top>8</top><width>72</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -630,7 +630,7 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>310</left><top>8</top><width>86</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="label">
@@ -644,12 +644,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),single)</visible>
                                 <control type="image">
                                     <left>334</left><top>8</top><width>62</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>331</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -663,12 +663,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),double)</visible>
                                 <control type="image">
                                     <left>320</left><top>8</top><width>76</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>317</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -682,12 +682,12 @@
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.EpisodeBadgeLabel)) + String.IsEqual(ListItem.Property(PlexKM.IsWatched),1) + String.IsEqual(ListItem.Property(PlexKM.EpisodeBadgeSize),triple)</visible>
                                 <control type="image">
                                     <left>294</left><top>8</top><width>102</width><height>28</height>
-                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture>
+                                    <texture colordiffuse="CC5F666B">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture>
                                     <aspectratio>stretch</aspectratio>
                                 </control>
                                 <control type="image">
                                     <left>301</left><top>13</top><width>18</width><height>18</height>
-                                    <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
+                                    <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/home/badges/plex_watched_check.png</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                                 <control type="label">
@@ -700,7 +700,7 @@
                             <!-- v551: focused episode progress moved slightly upward from the bottom for cleaner spacing. -->
                             <control type="image">
                                 <left>15</left><top>208</top><width>370</width><height>10</height>
-                                <texture>special://home/addons/plugin.video.plex_km/resources/skins/Default/media/info/progress/progress_bar_track_ep_370x10.png</texture>
+                                <texture>special://home/addons/plugin.video.km/resources/skins/Default/media/info/progress/progress_bar_track_ep_370x10.png</texture>
                                 <aspectratio>keep</aspectratio>
                                 <visible>!String.IsEmpty(ListItem.Property(PlexKM.ResumeProgressTexture370x10Exact)) + !String.IsEqual(ListItem.Property(PlexKM.IsWatched),1)</visible>
                             </control>
@@ -728,63 +728,63 @@
                         <control type="group">
                             <width>94</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.VideoBadgeSize),small)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>94</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>94</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>74</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>110</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.VideoBadgeSize),medium)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>110</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>110</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>90</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>126</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.VideoBadgeSize),large)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>126</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>126</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>106</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.VideoResolutionLabel)]</label></control>
                         </control>
 
                         <control type="group">
                             <width>82</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.AudioLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.AudioBadgeSize),small)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>82</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>82</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>62</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.AudioLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>128</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.AudioLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.AudioBadgeSize),medium)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>128</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>128</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>108</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.AudioLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>154</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.AudioLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.AudioBadgeSize),large)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>154</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>154</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>134</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.AudioLabel)]</label></control>
                         </control>
 
                         <control type="group">
                             <width>150</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.SubtitleLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.SubtitleBadgeSize),small)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>150</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>150</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>130</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.SubtitleLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>210</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.SubtitleLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.SubtitleBadgeSize),medium)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>210</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>210</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>190</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.SubtitleLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>330</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.SubtitleLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.SubtitleBadgeSize),large)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>330</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>330</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>310</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.SubtitleLabel)]</label></control>
                         </control>
                         <control type="group">
                             <width>430</width><height>30</height>
                             <visible>!String.IsEmpty(Container(5712).ListItem.Property(PlexKM.SubtitleLabel)) + String.IsEqual(Container(5712).ListItem.Property(PlexKM.SubtitleBadgeSize),xlarge)</visible>
-                            <control type="image"><left>0</left><top>0</top><width>430</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                            <control type="image"><left>0</left><top>0</top><width>430</width><height>30</height><texture colordiffuse="CC111111">special://home/addons/plugin.video.km/resources/skins/Default/media/common/colors/white.png</texture></control>
                             <control type="label"><left>10</left><top>0</top><width>410</width><height>30</height><align>center</align><aligny>center</aligny><font>plexkm_small</font><textcolor>DDFFFFFF</textcolor><label>$INFO[Container(5712).ListItem.Property(PlexKM.SubtitleLabel)]</label></control>
                         </control>
                     </control>

@@ -2,9 +2,9 @@
 
 이 저장소에는 라이선스가 서로 다른 두 Kodi 애드온이 포함됩니다.
 
-## plugin.video.plex_km
+## plugin.video.km
 
-MIT License가 적용됩니다. 자세한 내용은 `plugin.video.plex_km/LICENSE`를 확인하십시오.
+MIT License가 적용됩니다. 자세한 내용은 `plugin.video.km/LICENSE`를 확인하십시오.
 
 ## skin.plex.km
 
