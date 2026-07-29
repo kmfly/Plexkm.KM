@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <!-- v1392: hard-disable Kodi native volume OSD. PKM playback seek must not show Kodi OSD overlays. -->
+    <visible>false</visible>
+    <depth>DepthOSD</depth>
+    <zorder>0</zorder>
+    <controls>
+    </controls>
+</window>

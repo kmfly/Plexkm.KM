@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window type="dialog" id="1198">
+	<!-- v958: Dedicated PKM playback options panel. Does not replace Kodi settingslist window 1101. -->
+	<defaultcontrol always="true">11981</defaultcontrol>
+	<depth>DepthOSD+</depth>
+	<controls>
+		<control type="button">
+			<description>background close area</description>
+			<left>0</left>
+			<top>0</top>
+			<width>100%</width>
+			<bottom>320</bottom>
+			<texturefocus />
+			<texturenofocus />
+			<onclick>Action(close)</onclick>
+		</control>
+
+		<control type="group">
+			<bottom>0</bottom>
+			<height>320</height>
+			<animation effect="fade" start="0" end="100" time="160">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="120">WindowClose</animation>
+			<control type="image">
+				<left>-40</left>
+				<width>120%</width>
+				<height>360</height>
+				<texture flipy="true" colordiffuse="F2FFFFFF">frame/osdfade.png</texture>
+			</control>
+			<control type="label">
+				<centerleft>50%</centerleft>
+				<top>34</top>
+				<width>700</width>
+				<height>52</height>
+				<label>옵션</label>
+				<font>font45_title</font>
+				<textcolor>white</textcolor>
+				<shadowcolor>black</shadowcolor>
+				<align>center</align>
+				<aligny>center</aligny>
+			</control>
+			<control type="label">
+				<centerleft>50%</centerleft>
+				<top>88</top>
+				<width>960</width>
+				<height>34</height>
+				<label>재생 중 사용할 설정을 선택해 주세요.</label>
+				<font>font13</font>
+				<textcolor>grey</textcolor>
+				<shadowcolor>black</shadowcolor>
+				<align>center</align>
+				<aligny>center</aligny>
+			</control>
+
+			<control type="button" id="11981">
+				<left>300</left>
+				<top>152</top>
+				<width>210</width>
+				<height>58</height>
+				<label>오디오 설정</label>
+				<font>font13</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textcolor>white</textcolor>
+				<focusedcolor>black</focusedcolor>
+				<texturefocus colordiffuse="button_focus">colors/white.png</texturefocus>
+				<texturenofocus colordiffuse="22FFFFFF">colors/white.png</texturenofocus>
+				<onleft condition="Integer.IsGreater(VideoPlayer.AudioStreamCount,1)">11985</onleft>
+				<onleft condition="!Integer.IsGreater(VideoPlayer.AudioStreamCount,1)">11984</onleft>
+				<onright>11982</onright>
+				<onup>11981</onup>
+				<ondown>11981</ondown>
+				<onclick>ActivateWindow(osdaudiosettings)</onclick>
+			</control>
+
+			<control type="button" id="11982">
+				<left>540</left>
+				<top>152</top>
+				<width>210</width>
+				<height>58</height>
+				<label>자막 설정</label>
+				<font>font13</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textcolor>white</textcolor>
+				<focusedcolor>black</focusedcolor>
+				<texturefocus colordiffuse="button_focus">colors/white.png</texturefocus>
+				<texturenofocus colordiffuse="22FFFFFF">colors/white.png</texturenofocus>
+				<onleft>11981</onleft>
+				<onright>11983</onright>
+				<onup>11982</onup>
+				<ondown>11982</ondown>
+				<onclick>ActivateWindow(osdsubtitlesettings)</onclick>
+			</control>
+
+			<control type="button" id="11983">
+				<left>780</left>
+				<top>152</top>
+				<width>210</width>
+				<height>58</height>
+				<label>비디오 설정</label>
+				<font>font13</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textcolor>white</textcolor>
+				<focusedcolor>black</focusedcolor>
+				<texturefocus colordiffuse="button_focus">colors/white.png</texturefocus>
+				<texturenofocus colordiffuse="22FFFFFF">colors/white.png</texturenofocus>
+				<onleft>11982</onleft>
+				<onright>11984</onright>
+				<onup>11983</onup>
+				<ondown>11983</ondown>
+				<onclick>Dialog.Close(1198)</onclick>
+				<onclick>RunScript(special://home/addons/plugin.video.plex_km/default.py,action=video_select)</onclick>
+			</control>
+
+			<control type="button" id="11984">
+				<left>1020</left>
+				<top>152</top>
+				<width>210</width>
+				<height>58</height>
+				<label>재생속도</label>
+				<font>font13</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textcolor>white</textcolor>
+				<focusedcolor>black</focusedcolor>
+				<texturefocus colordiffuse="button_focus">colors/white.png</texturefocus>
+				<texturenofocus colordiffuse="22FFFFFF">colors/white.png</texturenofocus>
+				<onleft>11983</onleft>
+				<onright condition="Integer.IsGreater(VideoPlayer.AudioStreamCount,1)">11985</onright>
+				<onright condition="!Integer.IsGreater(VideoPlayer.AudioStreamCount,1)">11981</onright>
+				<onup>11984</onup>
+				<ondown>11984</ondown>
+				<onclick>Dialog.Close(1198)</onclick>
+				<onclick>ActivateWindow(1110)</onclick>
+				<visible>Player.TempoEnabled</visible>
+			</control>
+
+			<control type="button" id="11985">
+				<left>1260</left>
+				<top>152</top>
+				<width>210</width>
+				<height>58</height>
+				<label>음성 변경</label>
+				<font>font13</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<textcolor>white</textcolor>
+				<focusedcolor>black</focusedcolor>
+				<texturefocus colordiffuse="button_focus">colors/white.png</texturefocus>
+				<texturenofocus colordiffuse="22FFFFFF">colors/white.png</texturenofocus>
+				<onleft>11984</onleft>
+				<onright>11981</onright>
+				<onup>11985</onup>
+				<ondown>11985</ondown>
+				<onclick>AudioNextLanguage</onclick>
+				<visible>Integer.IsGreater(VideoPlayer.AudioStreamCount,1)</visible>
+			</control>
+
+			<control type="label">
+				<centerleft>50%</centerleft>
+				<top>230</top>
+				<width>1180</width>
+				<height>30</height>
+				<label>뒤로 가기: 옵션 닫기</label>
+				<font>font12</font>
+				<textcolor>grey</textcolor>
+				<shadowcolor>black</shadowcolor>
+				<align>center</align>
+				<aligny>center</aligny>
+			</control>
+		</control>
+	</controls>
+</window>

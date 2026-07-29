@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="13032">
+    <allowoverlay>no</allowoverlay>
+    <coordinates><system>1</system><posx>0</posx><posy>0</posy></coordinates>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>100%</width><height>100%</height>
+            <texture colordiffuse="55000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture>
+        </control>
+
+        <!-- v1625: Main PKM video panel. All row text uses font24 and fixed wide geometry so no ellipsis is generated. -->
+        <control type="group">
+            <left>74</left><top>430</top><width>760</width><height>390</height>
+            <visible>String.IsEqual(Window.Property(PlexKM.Video.Page),main)</visible>
+            <animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+            <animation effect="fade" start="100" end="0" time="80">WindowClose</animation>
+            <control type="image"><left>0</left><top>0</top><width>760</width><height>390</height><texture border="28" colordiffuse="F0181818">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>5</width><height>390</height><texture colordiffuse="FFFFB300">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label"><left>32</left><top>22</top><width>696</width><height>50</height><label>비디오</label><font>font32_title</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny></control>
+            <control type="image"><left>28</left><top>80</top><width>704</width><height>1</height><texture colordiffuse="33FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="list" id="7000">
+                <left>24</left><top>96</top><width>712</width><height>222</height>
+                <orientation>vertical</orientation><scrolltime>0</scrolltime>
+                <onleft>7000</onleft><onright>7000</onright><onup>7000</onup><ondown>7000</ondown>
+                <itemlayout width="712" height="74">
+                    <!-- Stream / mode rows -->
+                    <control type="label">
+                        <left>26</left><top>0</top><width>190</width><height>74</height>
+                        <label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>D8FFFFFF</textcolor><aligny>center</aligny>
+                        <visible>!String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                    <control type="label">
+                        <left>216</left><top>0</top><width>430</width><height>74</height>
+                        <label>$INFO[ListItem.Property(value)]</label><font>font24</font><textcolor>BFFFFFFF</textcolor><align>right</align><aligny>center</aligny>
+                        <visible>!String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                    <control type="label">
+                        <left>656</left><top>0</top><width>30</width><height>74</height>
+                        <label>›</label><font>font32_title</font><textcolor>AAFFFFFF</textcolor><align>center</align><aligny>center</aligny>
+                        <visible>String.IsEqual(ListItem.Property(arrow),1)</visible>
+                    </control>
+                    <!-- Default row gets the full row width. -->
+                    <control type="label">
+                        <left>26</left><top>0</top><width>650</width><height>74</height>
+                        <label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>D8FFFFFF</textcolor><aligny>center</aligny>
+                        <visible>String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                </itemlayout>
+                <focusedlayout width="712" height="74">
+                    <control type="image"><left>0</left><top>8</top><width>712</width><height>58</height><texture border="20" colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/buttons/pkm_select_white_end_round.png</texture></control>
+                    <!-- Stream / mode rows -->
+                    <control type="label">
+                        <left>26</left><top>0</top><width>190</width><height>74</height>
+                        <label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><aligny>center</aligny>
+                        <visible>!String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                    <control type="label">
+                        <left>216</left><top>0</top><width>430</width><height>74</height>
+                        <label>$INFO[ListItem.Property(value)]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><align>right</align><aligny>center</aligny>
+                        <visible>!String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                    <control type="label">
+                        <left>656</left><top>0</top><width>30</width><height>74</height>
+                        <label>›</label><font>font32_title</font><textcolor>FF000000</textcolor><align>center</align><aligny>center</aligny>
+                        <visible>String.IsEqual(ListItem.Property(arrow),1)</visible>
+                    </control>
+                    <!-- Default row gets the full row width. -->
+                    <control type="label">
+                        <left>26</left><top>0</top><width>650</width><height>74</height>
+                        <label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><aligny>center</aligny>
+                        <visible>String.IsEqual(ListItem.Property(row_type),save_default)</visible>
+                    </control>
+                </focusedlayout>
+            </control>
+        </control>
+
+        <!-- Video stream page -->
+        <control type="group">
+            <left>74</left><top>430</top><width>760</width><height>390</height>
+            <visible>String.IsEqual(Window.Property(PlexKM.Video.Page),streams)</visible>
+            <control type="image"><left>0</left><top>0</top><width>760</width><height>390</height><texture border="28" colordiffuse="F0181818">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>5</width><height>390</height><texture colordiffuse="FFFFB300">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label"><left>32</left><top>22</top><width>696</width><height>50</height><label>비디오 스트림</label><font>font32_title</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny></control>
+            <control type="image"><left>28</left><top>80</top><width>704</width><height>1</height><texture colordiffuse="33FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="list" id="7010">
+                <left>24</left><top>96</top><width>712</width><height>264</height>
+                <orientation>vertical</orientation><scrolltime>0</scrolltime>
+                <onleft>7010</onleft><onright>7010</onright><onup>7010</onup><ondown>7010</ondown>
+                <itemlayout width="712" height="66">
+                    <control type="label"><left>56</left><top>0</top><width>640</width><height>66</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>D8FFFFFF</textcolor><aligny>center</aligny></control>
+                    <control type="group"><left>18</left><top>23</top><width>20</width><height>20</height><visible>String.IsEqual(ListItem.Property(selected),1)</visible><control type="image"><left>1</left><top>1</top><width>18</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>17</top><width>18</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>17</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>4</left><top>4</top><width>12</width><height>12</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control></control>
+                </itemlayout>
+                <focusedlayout width="712" height="66">
+                    <control type="image"><left>0</left><top>6</top><width>712</width><height>54</height><texture border="20" colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/buttons/pkm_select_white_end_round.png</texture></control>
+                    <control type="label"><left>56</left><top>0</top><width>640</width><height>66</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><aligny>center</aligny></control>
+                    <control type="group"><left>18</left><top>23</top><width>20</width><height>20</height><visible>String.IsEqual(ListItem.Property(selected),1)</visible><control type="image"><left>1</left><top>1</top><width>18</width><height>2</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>17</top><width>18</width><height>2</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>17</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>4</left><top>4</top><width>12</width><height>12</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control></control>
+                </focusedlayout>
+            </control>
+        </control>
+
+        <!-- View mode page -->
+        <control type="group">
+            <left>74</left><top>430</top><width>760</width><height>390</height>
+            <visible>String.IsEqual(Window.Property(PlexKM.Video.Page),modes)</visible>
+            <control type="image"><left>0</left><top>0</top><width>760</width><height>390</height><texture border="28" colordiffuse="F0181818">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>5</width><height>390</height><texture colordiffuse="FFFFB300">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label"><left>32</left><top>22</top><width>696</width><height>50</height><label>화면 모드</label><font>font32_title</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny></control>
+            <control type="image"><left>28</left><top>80</top><width>704</width><height>1</height><texture colordiffuse="33FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="list" id="7020">
+                <left>24</left><top>96</top><width>712</width><height>264</height>
+                <orientation>vertical</orientation><scrolltime>0</scrolltime>
+                <onleft>7020</onleft><onright>7020</onright><onup>7020</onup><ondown>7020</ondown>
+                <itemlayout width="712" height="66">
+                    <control type="label"><left>56</left><top>0</top><width>640</width><height>66</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>D8FFFFFF</textcolor><aligny>center</aligny></control>
+                    <control type="group"><left>18</left><top>23</top><width>20</width><height>20</height><visible>String.IsEqual(ListItem.Property(selected),1)</visible><control type="image"><left>1</left><top>1</top><width>18</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>17</top><width>18</width><height>2</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>17</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>4</left><top>4</top><width>12</width><height>12</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control></control>
+                </itemlayout>
+                <focusedlayout width="712" height="66">
+                    <control type="image"><left>0</left><top>6</top><width>712</width><height>54</height><texture border="20" colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/buttons/pkm_select_white_end_round.png</texture></control>
+                    <control type="label"><left>56</left><top>0</top><width>640</width><height>66</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><aligny>center</aligny></control>
+                    <control type="group"><left>18</left><top>23</top><width>20</width><height>20</height><visible>String.IsEqual(ListItem.Property(selected),1)</visible><control type="image"><left>1</left><top>1</top><width>18</width><height>2</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>17</top><width>18</width><height>2</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>1</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>17</left><top>1</top><width>2</width><height>18</height><texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control><control type="image"><left>4</left><top>4</top><width>12</width><height>12</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control></control>
+                </focusedlayout>
+            </control>
+        </control>
+
+        <!-- v1638: Current stream info uses the same lower-left, progress-bar-overlap
+             geometry as the other PKM OSD menus.  Six compact rows fit without clipping. -->
+        <control type="group">
+            <left>74</left><top>430</top><width>760</width><height>390</height>
+            <visible>String.IsEqual(Window.Property(PlexKM.Video.Page),info)</visible>
+            <animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+            <animation effect="fade" start="100" end="0" time="80">WindowClose</animation>
+            <control type="image"><left>0</left><top>0</top><width>760</width><height>390</height><texture border="28" colordiffuse="F0181818">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>5</width><height>390</height><texture colordiffuse="FFFFB300">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label"><left>32</left><top>22</top><width>696</width><height>50</height><label>현재 비디오 스트림</label><font>font32_title</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny></control>
+            <control type="image"><left>28</left><top>80</top><width>704</width><height>1</height><texture colordiffuse="33FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="list" id="7030">
+                <left>24</left><top>96</top><width>712</width><height>270</height>
+                <orientation>vertical</orientation><scrolltime>0</scrolltime>
+                <onleft>7030</onleft><onright>7030</onright><onup>7030</onup><ondown>7030</ondown>
+                <itemlayout width="712" height="45">
+                    <control type="label"><left>26</left><top>0</top><width>220</width><height>45</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>D8FFFFFF</textcolor><aligny>center</aligny></control>
+                    <control type="label"><left>246</left><top>0</top><width>440</width><height>45</height><label>$INFO[ListItem.Property(value)]</label><font>font24</font><textcolor>BFFFFFFF</textcolor><align>right</align><aligny>center</aligny></control>
+                </itemlayout>
+                <focusedlayout width="712" height="45">
+                    <control type="image"><left>0</left><top>3</top><width>712</width><height>39</height><texture border="18" colordiffuse="FFFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/buttons/pkm_select_white_end_round.png</texture></control>
+                    <control type="label"><left>26</left><top>0</top><width>220</width><height>45</height><label>$INFO[ListItem.Label]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><aligny>center</aligny></control>
+                    <control type="label"><left>246</left><top>0</top><width>440</width><height>45</height><label>$INFO[ListItem.Property(value)]</label><font>font24</font><textcolor>FF000000</textcolor><selectedcolor>FF000000</selectedcolor><align>right</align><aligny>center</aligny></control>
+                </focusedlayout>
+            </control>
+        </control>
+    </controls>
+</window>

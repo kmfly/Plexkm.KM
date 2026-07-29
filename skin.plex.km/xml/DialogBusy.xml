@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <!-- v1504: hard-disable Kodi native busy/buffering spinner OSD again.
+         v1503 tried to reuse DialogBusy as a return fade layer, but it did not
+         render over the actual video surface on the user's system. -->
+    <visible>false</visible>
+    <depth>DepthMax</depth>
+    <zorder>0</zorder>
+    <controls>
+    </controls>
+</window>

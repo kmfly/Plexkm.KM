@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Kodi runtime/user data
+userdata/
+addon_data/
+cache/
+temp/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE/editor
+.idea/
+.vscode/
+*.bak
+*.tmp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local release output
+dist/
+*.zip

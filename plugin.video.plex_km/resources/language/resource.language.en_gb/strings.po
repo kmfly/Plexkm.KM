@@ -1,0 +1,128 @@
+# Kodi Media Center language file
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30000"
+msgid "Plex Connection"
+msgstr "Plex Connection"
+
+msgctxt "#30001"
+msgid "Plex Server URL"
+msgstr "Plex Server URL"
+
+msgctxt "#30002"
+msgid "Example: http://192.168.0.10:32400"
+msgstr "Example: http://192.168.0.10:32400"
+
+msgctxt "#30003"
+msgid "Plex Token"
+msgstr "Plex Token"
+
+msgctxt "#30004"
+msgid "X-Plex-Token value"
+msgstr "X-Plex-Token value"
+
+msgctxt "#30010"
+msgid "Sync / Cache"
+msgstr "Sync / Cache"
+
+msgctxt "#30011"
+msgid "Plex chunk size"
+msgstr "Plex chunk size"
+
+msgctxt "#30012"
+msgid "Number of items to fetch per Plex API request"
+msgstr "Number of items to fetch per Plex API request"
+
+msgctxt "#30013"
+msgid "Auto sync section when empty"
+msgstr "Auto sync section when empty"
+
+msgctxt "#30014"
+msgid "Automatically sync a Plex library when the local cache is empty"
+msgstr "Automatically sync a Plex library when the local cache is empty"
+
+msgctxt "#30015"
+msgid "Max items per sync, 0 = all"
+msgstr "Max items per sync, 0 = all"
+
+msgctxt "#30016"
+msgid "Limit items during sync for testing. Use 0 for all items."
+msgstr "Limit items during sync for testing. Use 0 for all items."
+
+msgctxt "#30017"
+msgid "Artwork mode"
+msgstr "Artwork mode"
+
+msgctxt "#30018"
+msgid "Direct is fastest. Transcode uses Plex photo transcode URLs."
+msgstr "Direct is fastest. Transcode uses Plex photo transcode URLs."
+
+msgctxt "#30019"
+msgid "Direct Plex thumb/art URL"
+msgstr "Direct Plex thumb/art URL"
+
+msgctxt "#30020"
+msgid "Plex photo transcode URL"
+msgstr "Plex photo transcode URL"
+
+msgctxt "#30030"
+msgid "Debug"
+msgstr "Debug"
+
+msgctxt "#30031"
+msgid "Enable debug log"
+msgstr "Enable debug log"
+
+msgctxt "#30032"
+msgid "Write detailed Plex KM logs to kodi.log"
+msgstr "Write detailed Plex KM logs to kodi.log"
+
+msgctxt "#30021"
+msgid "Auto sync PMS updates on open"
+msgstr "Auto sync PMS updates on open"
+
+msgctxt "#30022"
+msgid "When Plex KM is opened, refresh the local cache from the current Plex Media Server if the interval has passed."
+msgstr "When Plex KM is opened, refresh the local cache from the current Plex Media Server if the interval has passed."
+
+msgctxt "#30023"
+msgid "Auto sync interval minutes, 0 = every open"
+msgstr "Auto sync interval minutes, 0 = every open"
+
+msgctxt "#30024"
+msgid "How often to check PMS for new or updated items."
+msgstr "How often to check PMS for new or updated items."
+
+msgctxt "#30025"
+msgid "Show progress during auto sync"
+msgstr "Show progress during auto sync"
+
+msgctxt "#30026"
+msgid "Display a progress popup while automatic PMS sync runs."
+msgstr "Display a progress popup while automatic PMS sync runs"
+
+msgctxt "#30033"
+msgid "Performance logs"
+msgstr "Performance logs"
+
+msgctxt "#30034"
+msgid "Write wall-mode timing logs for DB query, ListItem build, addDirectoryItems, and endOfDirectory."
+msgstr "Write wall-mode timing logs for DB query, ListItem build, addDirectoryItems, and endOfDirectory."
+
+msgctxt "#30035"
+msgid "Plex DB for recommendation index"
+msgstr "Plex DB for recommendation index"
+
+msgctxt "#30036"
+msgid "Path to a copied Plex library DB file for initial recommendation index import. Example: com.plexapp.plugins.library.db"
+msgstr "Path to a copied Plex library DB file for initial recommendation index import. Example: com.plexapp.plugins.library.db"
+
+msgctxt "#30037"
+msgid "Update recommendation index after sync"
+msgstr "Update recommendation index after sync"
+
+msgctxt "#30038"
+msgid "If a Plex DB copy path is set, import directors, actors, genres, countries, and ratings after sync."
+msgstr "If a Plex DB copy path is set, import directors, actors, genres, countries, and ratings after sync."

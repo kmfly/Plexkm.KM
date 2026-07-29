@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="13022">
+    <defaultcontrol always="true">101</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="DD000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture>
+        </control>
+        <control type="group">
+            <left>220</left><top>100</top><width>1480</width><height>880</height>
+            <control type="image">
+                <left>0</left><top>0</top><width>1480</width><height>880</height>
+                <texture colordiffuse="FF050607">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture>
+            </control>
+            <control type="image"><left>0</left><top>0</top><width>1480</width><height>1</height><texture colordiffuse="66777777">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>879</top><width>1480</width><height>1</height><texture colordiffuse="66777777">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>0</left><top>0</top><width>1</width><height>880</height><texture colordiffuse="66777777">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="image"><left>1479</left><top>0</top><width>1</width><height>880</height><texture colordiffuse="66777777">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="label" id="100">
+                <left>48</left><top>28</top><width>1384</width><height>56</height>
+                <font>plexkm_font37</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>입력</label>
+            </control>
+            <control type="image"><left>48</left><top>96</top><width>1384</width><height>2</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+            <control type="group">
+                <left>48</left><top>126</top><width>1384</width><height>90</height>
+                <control type="image"><left>0</left><top>0</top><width>1384</width><height>90</height><texture colordiffuse="221E2022">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>89</top><width>1384</width><height>1</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>0</left><top>0</top><width>1</width><height>90</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="image"><left>1383</left><top>0</top><width>1</width><height>90</height><texture colordiffuse="AAFFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                <control type="button" id="101">
+                    <left>24</left><top>0</top><width>1336</width><height>90</height>
+                    <font>plexkm_font25</font><textcolor>FFFFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <align>left</align><aligny>center</aligny><label>입력하세요</label>
+                    <texturefocus colordiffuse="12FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texturefocus>
+                    <texturenofocus />
+                    <onleft>101</onleft><onright>101</onright><onup>101</onup><ondown>200</ondown>
+                </control>
+            </control>
+            <control type="panel" id="200">
+                <left>48</left><top>258</top><width>1384</width><height>570</height>
+                <orientation>vertical</orientation><movement>0</movement><scrolltime>0</scrolltime>
+                <onleft>200</onleft><onright>200</onright><onup>101</onup><ondown>200</ondown>
+                <itemlayout width="138" height="76">
+                    <control type="image"><left>5</left><top>6</top><width>128</width><height>64</height><texture colordiffuse="18FFFFFF">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                    <control type="label"><left>5</left><top>0</top><width>128</width><height>76</height><font>plexkm_font12</font><textcolor>CCFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Label]</label></control>
+                </itemlayout>
+                <focusedlayout width="138" height="76">
+                    <control type="image"><left>2</left><top>3</top><width>134</width><height>70</height><texture colordiffuse="FFE5B400">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/white.png</texture></control>
+                    <control type="label"><left>2</left><top>0</top><width>134</width><height>76</height><font>plexkm_font12</font><textcolor>FF111111</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Label]</label></control>
+                </focusedlayout>
+            </control>
+        </control>
+    </controls>
+</window>

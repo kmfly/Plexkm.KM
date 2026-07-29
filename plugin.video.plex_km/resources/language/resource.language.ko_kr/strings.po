@@ -1,0 +1,128 @@
+# Kodi Media Center language file
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30000"
+msgid "Plex Connection"
+msgstr "Plex 연결"
+
+msgctxt "#30001"
+msgid "Plex Server URL"
+msgstr "Plex 서버 주소"
+
+msgctxt "#30002"
+msgid "Example: http://192.168.0.10:32400"
+msgstr "예: http://192.168.0.10:32400"
+
+msgctxt "#30003"
+msgid "Plex Token"
+msgstr "Plex 토큰"
+
+msgctxt "#30004"
+msgid "X-Plex-Token value"
+msgstr "X-Plex-Token 값"
+
+msgctxt "#30010"
+msgid "Sync / Cache"
+msgstr "동기화 / 캐시"
+
+msgctxt "#30011"
+msgid "Plex chunk size"
+msgstr "Plex 청크 크기"
+
+msgctxt "#30012"
+msgid "Number of items to fetch per Plex API request"
+msgstr "Plex API 요청당 가져올 항목 수"
+
+msgctxt "#30013"
+msgid "Auto sync section when empty"
+msgstr "캐시가 비었을 때 자동 동기화"
+
+msgctxt "#30014"
+msgid "Automatically sync a Plex library when the local cache is empty"
+msgstr "로컬 캐시가 비어 있으면 Plex 라이브러리를 자동 동기화"
+
+msgctxt "#30015"
+msgid "Max items per sync, 0 = all"
+msgstr "동기화 최대 항목 수, 0 = 전체"
+
+msgctxt "#30016"
+msgid "Limit items during sync for testing. Use 0 for all items."
+msgstr "테스트용 동기화 항목 제한. 전체는 0 사용."
+
+msgctxt "#30017"
+msgid "Artwork mode"
+msgstr "아트워크 방식"
+
+msgctxt "#30018"
+msgid "Direct is fastest. Transcode uses Plex photo transcode URLs."
+msgstr "Direct가 가장 빠릅니다. Transcode는 Plex photo transcode URL을 사용합니다."
+
+msgctxt "#30019"
+msgid "Direct Plex thumb/art URL"
+msgstr "Plex thumb/art 직접 URL"
+
+msgctxt "#30020"
+msgid "Plex photo transcode URL"
+msgstr "Plex photo transcode URL"
+
+msgctxt "#30030"
+msgid "Debug"
+msgstr "디버그"
+
+msgctxt "#30031"
+msgid "Enable debug log"
+msgstr "디버그 로그 사용"
+
+msgctxt "#30032"
+msgid "Write detailed Plex KM logs to kodi.log"
+msgstr "자세한 Plex KM 로그를 kodi.log에 기록"
+
+msgctxt "#30021"
+msgid "Auto sync PMS updates on open"
+msgstr "실행 시 PMS 업데이트 자동 동기화"
+
+msgctxt "#30022"
+msgid "When Plex KM is opened, refresh the local cache from the current Plex Media Server if the interval has passed."
+msgstr "Plex KM 실행 시 설정된 주기가 지났으면 현재 Plex Media Server 기준으로 로컬 캐시를 갱신합니다."
+
+msgctxt "#30023"
+msgid "Auto sync interval minutes, 0 = every open"
+msgstr "자동 동기화 주기(분), 0 = 매 실행"
+
+msgctxt "#30024"
+msgid "How often to check PMS for new or updated items."
+msgstr "PMS의 신규/수정 항목을 확인할 주기입니다."
+
+msgctxt "#30025"
+msgid "Show progress during auto sync"
+msgstr "자동 동기화 중 진행창 표시"
+
+msgctxt "#30026"
+msgid "Display a progress popup while automatic PMS sync runs."
+msgstr "자동 PMS 동기화 중 진행 팝업을 표시합니다."
+
+msgctxt "#30033"
+msgid "Performance logs"
+msgstr "성능 로그 사용"
+
+msgctxt "#30034"
+msgid "Write wall-mode timing logs for DB query, ListItem build, addDirectoryItems, and endOfDirectory."
+msgstr "월모드 분석용으로 DB 조회, ListItem 생성, addDirectoryItems, endOfDirectory 시간을 로그에 남깁니다."
+
+msgctxt "#30035"
+msgid "Plex 추천 인덱스용 DB"
+msgstr "Plex 추천 인덱스용 DB"
+
+msgctxt "#30036"
+msgid "초기 추천 인덱스 구축용 Plex 라이브러리 DB 복사본 경로입니다. 예: com.plexapp.plugins.library.db"
+msgstr "초기 추천 인덱스 구축용 Plex 라이브러리 DB 복사본 경로입니다. 예: com.plexapp.plugins.library.db"
+
+msgctxt "#30037"
+msgid "동기화 후 추천 인덱스 갱신"
+msgstr "동기화 후 추천 인덱스 갱신"
+
+msgctxt "#30038"
+msgid "Plex DB 복사본 경로가 있으면 동기화 후 감독/배우/장르/국가/평점 추천 인덱스를 가져옵니다."
+msgstr "Plex DB 복사본 경로가 있으면 동기화 후 감독/배우/장르/국가/평점 추천 인덱스를 가져옵니다."

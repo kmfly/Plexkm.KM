@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">401</defaultcontrol>
+    <coordinates>
+        <left>0</left>
+        <top>0</top>
+    </coordinates>
+    <controls>
+        <!-- v1323: Kodi native notifications use PKM top-right notification style with icon. XML-only. -->
+        <control type="group">
+            <right>40</right>
+            <top>62</top>
+            <width>520</width>
+            <height>124</height>
+            <animation effect="fade" start="0" end="100" time="120">WindowOpen</animation>
+            <animation effect="fade" start="100" end="0" time="120">WindowClose</animation>
+
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>520</width>
+                <height>124</height>
+                <texture colordiffuse="F21B1F21">colors/white.png</texture>
+            </control>
+
+            <control type="image">
+                <left>0</left>
+                <top>0</top>
+                <width>3</width>
+                <height>124</height>
+                <texture colordiffuse="FFFFC400">colors/white.png</texture>
+            </control>
+
+            <control type="image" id="400">
+                <left>24</left>
+                <top>34</top>
+                <width>56</width>
+                <height>56</height>
+                <aspectratio align="center" aligny="center">keep</aspectratio>
+            </control>
+
+            <control type="label" id="401">
+                <left>104</left>
+                <top>17</top>
+                <width>388</width>
+                <height>25</height>
+                <font>plexkm_notify_title</font>
+                <textcolor>FFFFC400</textcolor>
+                <shadowcolor>AA000000</shadowcolor>
+                <align>left</align>
+                <aligny>center</aligny>
+            </control>
+
+            <control type="textbox" id="402">
+                <left>104</left>
+                <top>48</top>
+                <width>388</width>
+                <height>62</height>
+                <font>plexkm_small</font>
+                <textcolor>EEFFFFFF</textcolor>
+                <shadowcolor>AA000000</shadowcolor>
+                <align>left</align>
+                <aligny>top</aligny>
+                <autoscroll>false</autoscroll>
+            </control>
+        </control>
+    </controls>
+</window>

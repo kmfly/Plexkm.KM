@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<!-- v1656: the skin must remain bootable without plugin.video.plex_km.
+	     All startup-critical fonts are now owned by the skin itself. -->
+	<onload condition="System.HasAddon(plugin.video.plex_km)">SetProperty(PlexKM.SkinStartupSplash,1,home)</onload>
+	<onload condition="System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.StartupReadyV1619,home)</onload>
+	<onload condition="System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.FullSceneComposedV1643,home)</onload>
+	<onload condition="System.HasAddon(plugin.video.plex_km)">ReplaceWindow($INFO[System.StartupWindow])</onload>
+
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.SkinStartupSplash,home)</onload>
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.StartupReadyV1619,home)</onload>
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.FullSceneComposedV1643,home)</onload>
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">Notification(Plex KM,PKM 애드온이 없습니다. 먼저 설치해 주세요.,10000)</onload>
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">ReplaceWindow($INFO[System.StartupWindow])</onload>
+	<controls>
+		<control type="image">
+			<left>0</left><top>0</top><width>1920</width><height>1080</height>
+			<texture>colors/black.png</texture><aspectratio>stretch</aspectratio>
+		</control>
+<control type="image">
+			<left>0</left><top>0</top><width>1920</width><height>1080</height>
+			<texture>startup/plexkm_loading_v3_pfirst_frames/frame_000.png</texture><aspectratio>stretch</aspectratio>
+			<visible>System.HasAddon(plugin.video.plex_km)</visible>
+		</control>
+	</controls>
+</window>

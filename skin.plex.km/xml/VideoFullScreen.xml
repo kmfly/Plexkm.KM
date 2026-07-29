@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<!-- v1537: fullscreen Back is Kodi-native; return fade overlay XML remains only for explicit non-fullscreen callers.
+	     The script pauses first, then raises ReturnFade so the paused frame darkens
+	     before Stop and Home/Info reveal. -->
+	<!-- v1537: no PKM onback handler here; fullscreen Back is left to Kodi native handling. -->
+	<defaultcontrol></defaultcontrol>
+	<controls>
+		<control type="group" id="0">
+			<control type="label" id="10">
+				<left>45</left>
+				<top>15</top>
+				<width>1770</width>
+				<height>100</height>
+				<label></label>
+				<font>font12</font>
+				<shadowcolor>black</shadowcolor>
+			</control>
+			<control type="label" id="11">
+				<left>45</left>
+				<top>45</top>
+				<width>1770</width>
+				<height>100</height>
+				<label></label>
+				<font>font12</font>
+				<shadowcolor>black</shadowcolor>
+			</control>
+			<control type="label" id="12">
+				<left>45</left>
+				<top>75</top>
+				<width>1770</width>
+				<height>100</height>
+				<label></label>
+				<font>font12</font>
+				<shadowcolor>black</shadowcolor>
+			</control>
+		</control>
+		<control type="group" id="1">
+			<!-- v1636: cache/seek spinner uses the shared Apple ring size profile. Native opening has its own opaque v1497 group below. -->
+			<depth>DepthOSD+</depth>
+			<visible>Player.Caching | Player.Seeking | String.IsEqual(Window(home).Property(PlexKM.SeekQuick.Committing),1)</visible>
+			<animation effect="fade" start="100" end="0" time="420" tween="cubic" easing="out">Hidden</animation>
+			<left>0</left>
+			<top>0</top>
+			<width>100%</width>
+			<height>100%</height>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>100%</width>
+				<height>100%</height>
+				<texture colordiffuse="99000000">colors/black.png</texture>
+				<aspectratio>stretch</aspectratio>
+			</control>
+			<control type="multiimage" id="163600">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>64</width>
+			    <height>64</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_small_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),small)</visible>
+			</control>
+			<control type="multiimage" id="163601">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>128</width>
+			    <height>128</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_medium_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>!String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),small) + !String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),large)</visible>
+			</control>
+			<control type="multiimage" id="163602">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>256</width>
+			    <height>256</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_large_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),large)</visible>
+			</control>
+		</control>
+		<control type="group" id="14959">
+			<!-- v1636: native playback opening overlay: opaque black + shared Apple ring spinner.
+			     This replaces v1496's black-only cover that was drawn above the spinner. -->
+			<depth>DepthOSD+</depth>
+			<visible>String.IsEqual(Window(10000).Property(PlexKM.Playback.NativeOpening),1)</visible>
+			<animation effect="fade" start="100" end="0" time="420" tween="cubic" easing="out">Hidden</animation>
+			<left>0</left>
+			<top>0</top>
+			<width>100%</width>
+			<height>100%</height>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>100%</width>
+				<height>100%</height>
+				<texture colordiffuse="FF000000">colors/black.png</texture>
+				<aspectratio>stretch</aspectratio>
+			</control>
+			<control type="multiimage" id="163610">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>64</width>
+			    <height>64</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_small_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),small)</visible>
+			</control>
+			<control type="multiimage" id="163611">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>128</width>
+			    <height>128</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_medium_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>!String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),small) + !String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),large)</visible>
+			</control>
+			<control type="multiimage" id="163612">
+			    <centerleft>50%</centerleft>
+			    <centertop>50%</centertop>
+			    <width>256</width>
+			    <height>256</height>
+			    <aspectratio>keep</aspectratio>
+			    <imagepath>osd/plex_player/spinner_apple_ring_large_frames</imagepath>
+			    <timeperimage>42</timeperimage>
+			    <fadetime>0</fadetime>
+			    <randomize>false</randomize>
+			    <loop>true</loop>
+			    <visible>String.IsEqual(Window(10000).Property(PlexKM.Spinner.Size),large)</visible>
+			</control>
+		</control>
+
+		<control type="group" id="14960">
+			<!-- v1502/v1503 fallback: fullscreen fallback skin-layer fade over the paused frame. -->
+			<depth>DepthOSD+</depth>
+			<visible>String.IsEqual(Window(10000).Property(PlexKM.Playback.ReturnFade),1) + !String.IsEqual(Window(10000).Property(PlexKM.Playback.ReturnFade.DialogMode),1)</visible>
+			<animation effect="fade" start="0" end="100" time="1180" tween="cubic" easing="out">Visible</animation>
+			<left>0</left>
+			<top>0</top>
+			<width>100%</width>
+			<height>100%</height>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>100%</width>
+				<height>100%</height>
+				<texture colordiffuse="FF000000">colors/black.png</texture>
+				<aspectratio>stretch</aspectratio>
+			</control>
+		</control>
+	</controls>
+</window>

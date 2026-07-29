@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings version="1">
+    <section id="plugin.video.plex_km">
+        <category id="connection" label="30000">
+            <group id="1">
+                <setting id="plex_url" type="string" label="30001" help="30002">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><heading>30001</heading></control>
+                </setting>
+                <setting id="plex_token" type="string" label="30003" help="30004">
+                    <level>0</level>
+                    <default></default>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string" hidden="true"><heading>30003</heading></control>
+                </setting>
+                <setting id="plex_url_history" type="string" label="Plex URL History">
+                    <level>4</level>
+                    <default></default>
+                    <visible>false</visible>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><heading>Plex URL History</heading></control>
+                </setting>
+                <setting id="plex_db_path_history" type="string" label="Plex DB Path History">
+                    <level>4</level>
+                    <default></default>
+                    <visible>false</visible>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><heading>Plex DB Path History</heading></control>
+                </setting>
+                <setting id="plex_db_path" type="path" label="30035" help="30036">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                        <writable>false</writable>
+                        <masking>*.db</masking>
+                    </constraints>
+                    <control type="button" format="file"><heading>30035</heading></control>
+                </setting>
+                <setting id="recommend_index_import_on_sync" type="boolean" label="30037" help="30038">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="sync" label="30010">
+            <group id="1">
+                <setting id="chunk_size" type="integer" label="30011" help="30012">
+                    <level>0</level>
+                    <default>200</default>
+                    <constraints><minimum>50</minimum><maximum>1000</maximum></constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+                <setting id="sync_on_open" type="boolean" label="30013" help="30014">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="auto_sync_on_start" type="boolean" label="30021" help="30022">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="auto_sync_interval_minutes" type="integer" label="30023" help="30024">
+                    <level>0</level>
+                    <default>60</default>
+                    <constraints><minimum>0</minimum><maximum>10080</maximum></constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+                <setting id="auto_sync_show_progress" type="boolean" label="30025" help="30026">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="max_sync_items" type="integer" label="30015" help="30016">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints><minimum>0</minimum><maximum>100000</maximum></constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+
+                <setting id="startup_prewarm" type="boolean" label="Startup prewarm Plex wall cache" help="Prepare Plex wall caches after Kodi starts.">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="startup_cinematic_hold_seconds" type="number" label="초기화면 빈 화면 유지 시간(초)" help="PKM 홈 시작 시 완성된 화면을 뒤에서 준비시키고, 지정 시간 후 좌우 슬라이드 커버로 화면을 공개합니다. 0이면 사용하지 않습니다.">
+                    <level>0</level>
+                    <default>1.5</default>
+                    <constraints><minimum>0</minimum><maximum>10</maximum></constraints>
+                    <control type="edit" format="number"><heading>초기화면 빈 화면 유지 시간(초)</heading></control>
+                </setting>
+                <setting id="art_mode" type="string" label="30017" help="30018">
+                    <level>0</level>
+                    <default>direct</default>
+                    <constraints>
+                        <options>
+                            <option label="30019">direct</option>
+                            <option label="30020">transcode</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+            </group>
+        </category>
+
+
+        <category id="appearance" label="화면 / 스피너">
+            <group id="1">
+                <setting id="spinner_size" type="string" label="Apple 링 스피너 크기" help="PKM 홈, 재생 준비, 버퍼링/탐색 화면에 공통으로 적용되는 Apple 링 스피너 크기입니다.">
+                    <level>0</level>
+                    <default>medium</default>
+                    <constraints>
+                        <options>
+                            <option label="소 (64px)">small</option>
+                            <option label="중 (128px)">medium</option>
+                            <option label="대 (256px)">large</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+            </group>
+        </category>
+
+        <category id="library_management" label="라이브러리 관리">
+            <group id="1">
+                <setting id="library_management_note" type="string" label="라이브러리 선택/관리" help="PKM 홈 사이드바의 Plex KM 설정에서 라이브러리 선택/관리 메뉴를 열어 체크박스로 사용할 Plex 라이브러리를 선택합니다.">
+                    <level>0</level>
+                    <default>PKM 홈 &gt; Plex KM 설정 &gt; 라이브러리 선택/관리</default>
+                    <control type="edit" format="string"><heading>라이브러리 선택/관리</heading></control>
+                </setting>
+            </group>
+        </category>
+
+        <category id="cine21" label="씨네21 평점">
+            <group id="1">
+                <setting id="cine21_ratings_db_path" type="path" label="cine21_rate_build.db 경로" help="PKM 설정 > 외부 평점 관리 > 씨네21 평점 > 씨네21 평점 DB 가져오기에서 선택한 Cine21 평점 DB 파일 경로입니다.">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                        <writable>false</writable>
+                        <masking>*.db</masking>
+                    </constraints>
+                    <control type="button" format="file"><heading>cine21_rate_build.db 선택</heading></control>
+                </setting>
+            </group>
+        </category>
+
+
+        <category id="watcha" label="왓챠피디아 평점">
+            <group id="1">
+                <setting id="watcha_build_db_path" type="path" label="watcha_rate_build.db 경로" help="PKM 설정 > 외부 평점 관리 > 왓챠피디아 평점 > 왓챠피디아 평점 DB 가져오기에서 선택한 왓챠피디아 평점 빌드 DB 파일 경로입니다.">
+                    <level>0</level>
+                    <default></default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                        <writable>false</writable>
+                        <masking>*.db</masking>
+                    </constraints>
+                    <control type="button" format="file"><heading>watcha_rate_build.db 선택</heading></control>
+                </setting>
+            </group>
+        </category>
+        <category id="debug" label="30030">
+            <group id="1">
+                <setting id="debug_log" type="boolean" label="30031" help="30032">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="perf_log" type="boolean" label="30033" help="30034">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>

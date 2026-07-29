@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<addon id="plugin.video.plex_km" name="Plex KM" version="1.0.0" provider-name="KM">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0" />
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="default.py">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.service" library="service.py" start="startup" />
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Plex library browser for KM skin</summary>
+		<summary lang="ko_KR">Plex KM에 사용되는 애드온입니다.</summary>
+		<description lang="en_GB">Reads Plex libraries, caches metadata/artwork locally, and exposes fast plugin:// lists for Kodi skins.</description>
+		<description lang="ko_KR">Plex KM에 사용되는 애드온입니다.</description>
+		<platform>all</platform>
+		<source>https://github.com/kmfly/Plexkm.KM</source>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+		<license>MIT</license>
+	</extension>
+</addon>

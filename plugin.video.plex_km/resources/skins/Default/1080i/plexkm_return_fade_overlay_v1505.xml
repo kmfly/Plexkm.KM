@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="13043">
+    <!-- v1505: visible return fade over the current video frame without forced pause.
+         Like v1504, this dialog has no WindowClose animation.  It fades in
+         to full black over video, remains black during Stop, then closes
+         instantly only after the Home-side black cover is already active. -->
+    <defaultcontrol always="true">9999</defaultcontrol>
+    <coordinates>
+        <system>1</system>
+        <left>0</left>
+        <top>0</top>
+    </coordinates>
+    <controls>
+        <control type="image" id="150401">
+            <left>0</left>
+            <top>0</top>
+            <width>100%</width>
+            <height>100%</height>
+            <texture colordiffuse="FF000000">special://home/addons/plugin.video.plex_km/resources/skins/Default/media/common/colors/black.png</texture>
+            <aspectratio>stretch</aspectratio>
+            <animation effect="fade" start="0" end="100" time="1180" tween="cubic" easing="out">WindowOpen</animation>
+        </control>
+        <control type="button" id="9999">
+            <left>-10</left>
+            <top>-10</top>
+            <width>1</width>
+            <height>1</height>
+            <label></label>
+            <texturefocus>-</texturefocus>
+            <texturenofocus>-</texturenofocus>
+        </control>
+    </controls>
+</window>

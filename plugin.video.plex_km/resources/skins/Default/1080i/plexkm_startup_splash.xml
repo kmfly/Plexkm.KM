@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <controls>
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>special://home/addons/skin.plex.km/media/colors/black.png</texture>
+            <aspectratio>stretch</aspectratio>
+        </control>
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>special://home/addons/skin.plex.km/media/startup/plexkm_loading_v3_pfirst_frames/frame_000.png</texture>
+            <aspectratio>stretch</aspectratio>
+        </control>
+    </controls>
+</window>
