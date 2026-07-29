@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="skin.plex.km" version="1.0.1" name="Plex KM Skin" provider-name="KM">
+<addon id="skin.plex.km" version="1.0.2" name="Plex KM Skin" provider-name="KM">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
 	</requires>

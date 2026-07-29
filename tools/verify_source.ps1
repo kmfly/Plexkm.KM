@@ -1,13 +1,17 @@
 ﻿$ErrorActionPreference = "Stop"
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$ExpectedSkinVersion = "1.0.1"
+$ExpectedSkinVersion = "1.0.2"
 $ExpectedPluginVersion = "1.0.2"
 
 $SkinXml = Join-Path $RepoRoot "skin.plex.km\addon.xml"
 $PluginXml = Join-Path $RepoRoot "plugin.video.plex_km\addon.xml"
 $StartupXml = Join-Path $RepoRoot "skin.plex.km\xml\Startup.xml"
 $ServicePy = Join-Path $RepoRoot "plugin.video.plex_km\service.py"
+$IncludesButtonsXml = Join-Path $RepoRoot "skin.plex.km\xml\Includes_Buttons.xml"
+$DialogAddonInfoXml = Join-Path $RepoRoot "skin.plex.km\xml\DialogAddonInfo.xml"
+$SkinIcon = Join-Path $RepoRoot "skin.plex.km\resources\icon.png"
+$StartupLogo = Join-Path $RepoRoot "skin.plex.km\media\startup\plexkm_white_v4.png"
 
 [xml]$Skin = Get-Content -LiteralPath $SkinXml -Encoding UTF8
 [xml]$Plugin = Get-Content -LiteralPath $PluginXml -Encoding UTF8
@@ -45,9 +49,9 @@ $StartupText = Get-Content `
     -Encoding UTF8
 
 if (-not $StartupText.Contains(
-    "Plexkm.KM 저장소의 비디오 애드온에서 Plex KM을 설치해 주세요."
+    "KM repository for Kodi의 비디오 애드온에서 Plex KM을 설치해 주세요."
 )) {
-    throw "Manual plugin installation notice is missing"
+    throw "Unified repository installation notice is missing"
 }
 
 $ServiceText = Get-Content `
@@ -96,6 +100,83 @@ if ($gateIndex -gt $initializationIndex) {
     throw "v1917 startup gate must run before PKM initialization"
 }
 
+$IncludesText = Get-Content `
+    -LiteralPath $IncludesButtonsXml `
+    -Raw `
+    -Encoding UTF8
+
+$DialogText = Get-Content `
+    -LiteralPath $DialogAddonInfoXml `
+    -Raw `
+    -Encoding UTF8
+
+if (-not $IncludesText.Contains('<include name="AddonInfoDialogButton">')) {
+    throw "AddonInfoDialogButton include is missing"
+}
+
+if (-not $IncludesText.Contains('<include name="AddonInfoDialogToggleButton">')) {
+    throw "AddonInfoDialogToggleButton include is missing"
+}
+
+if (
+    ([regex]::Matches(
+        $DialogText,
+        '<include content="AddonInfoDialogButton">'
+    ).Count) -ne 5
+) {
+    throw "AddonInfoDialogButton usage count must be 5"
+}
+
+if (
+    ([regex]::Matches(
+        $DialogText,
+        '<include content="AddonInfoDialogToggleButton">'
+    ).Count) -ne 2
+) {
+    throw "AddonInfoDialogToggleButton usage count must be 2"
+}
+
+if ($DialogText.Contains('<include content="InfoDialogButton">')) {
+    throw "Shared InfoDialogButton must not remain in DialogAddonInfo.xml"
+}
+
+if ($DialogText.Contains('<include content="InfoDialogToggleButton">')) {
+    throw "Shared InfoDialogToggleButton must not remain in DialogAddonInfo.xml"
+}
+
+$id13 = [regex]::Match(
+    $DialogText,
+    '(?s)<control type="radiobutton" id="13">.*?</control>'
+)
+
+if (-not $id13.Success) {
+    throw "DialogAddonInfo control id 13 is missing"
+}
+
+if (-not $id13.Value.Contains('<radiowidth>64</radiowidth>')) {
+    throw "DialogAddonInfo control id 13 width is not 64"
+}
+
+if (-not $id13.Value.Contains('<radioheight>64</radioheight>')) {
+    throw "DialogAddonInfo control id 13 height is not 64"
+}
+
+$SkinIconHash = (
+    Get-FileHash `
+        -LiteralPath $SkinIcon `
+        -Algorithm SHA256
+).Hash
+
+$StartupLogoHash = (
+    Get-FileHash `
+        -LiteralPath $StartupLogo `
+        -Algorithm SHA256
+).Hash
+
+if ($SkinIconHash -ne $StartupLogoHash) {
+    throw "Skin icon is not the exact plexkm_white_v4.png original"
+}
+
 $Forbidden = Get-ChildItem `
     -LiteralPath $RepoRoot `
     -Recurse `
@@ -120,4 +201,6 @@ if ($Forbidden) {
 Write-Host "Source verification passed."
 Write-Host "Skin version: $($Skin.addon.version)"
 Write-Host "Plugin version: $($Plugin.addon.version)"
-Write-Host "Installation flow: skin-first and plugin-first both guarded"
+Write-Host "Addon info icons: 64x64 square, add-on dialog only"
+Write-Host "Skin icon: exact plexkm_white_v4.png original"
+Write-Host "Repository label: KM repository for Kodi"

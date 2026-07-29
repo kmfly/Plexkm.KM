@@ -10,7 +10,7 @@
 	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.SkinStartupSplash,home)</onload>
 	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.StartupReadyV1619,home)</onload>
 	<onload condition="!System.HasAddon(plugin.video.plex_km)">ClearProperty(PlexKM.Home.FullSceneComposedV1643,home)</onload>
-	<onload condition="!System.HasAddon(plugin.video.plex_km)">Notification(Plex KM,Plexkm.KM 저장소의 비디오 애드온에서 Plex KM을 설치해 주세요.,15000)</onload>
+	<onload condition="!System.HasAddon(plugin.video.plex_km)">Notification(Plex KM,KM repository for Kodi의 비디오 애드온에서 Plex KM을 설치해 주세요.,15000)</onload>
 	<onload condition="!System.HasAddon(plugin.video.plex_km)">ReplaceWindow($INFO[System.StartupWindow])</onload>
 	<controls>
 		<control type="image">
