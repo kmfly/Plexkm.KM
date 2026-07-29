@@ -1664,8 +1664,11 @@ def _autostart_home_window(monitor):
                     pass
 
                 if _settings_dialog_active():
-                    xbmc.log("[%s] AUTOSTART_HOME_SKIP reason=settings_dialog_active attempt=%d" % (ADDON_ID, attempt), xbmc.LOGINFO)
-                    return
+                    xbmc.log("[%s] AUTOSTART_HOME_WAIT_V1916 reason=modal_active attempt=%d" % (ADDON_ID, attempt), xbmc.LOGINFO)
+                    while _settings_dialog_active():
+                        if monitor.waitForAbort(0.25) or _service_stopping(monitor):
+                            return
+                    xbmc.log("[%s] AUTOSTART_HOME_RESUME_V1916 reason=modal_closed attempt=%d" % (ADDON_ID, attempt), xbmc.LOGINFO)
 
                 try:
                     home = xbmcgui.Window(10000)

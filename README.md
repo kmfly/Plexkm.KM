@@ -7,23 +7,26 @@ Kodi 21 Omega용 Plex KM 스킨과 플러그인 소스입니다.
 - `skin.plex.km`: Plex KM 스킨
 - `plugin.video.plex_km`: Plex 서버 연동, 동기화 및 PKM 홈 실행 플러그인
 
-## 최초 공개 버전
+## 공개 버전
 
-- Skin: `1.0.0`
-- Plugin: `1.0.0`
+- Skin: `1.0.1`
+- Plugin: `1.0.1`
 
-`skin.plex.km`은 `plugin.video.plex_km` 1.0.0 이상을 필수 의존성으로 사용합니다.
-Kodi 저장소에서 스킨 설치를 선택하면 Kodi가 플러그인을 자동으로 설치한 뒤 스킨 설치를 완료합니다.
+스킨과 플러그인은 각각 독립적으로 설치합니다. 스킨 설치 과정에서 플러그인을 필수 의존성으로 자동 설치하지 않습니다.
 
 ## 요구 사항
 
 - Kodi 21 Omega
 - Plex Media Server
 
-## 설치
+## 설치 순서
 
-일반 사용자는 KM 저장소에서 Plex KM 스킨을 설치합니다.
-개발 테스트용 ZIP은 저장소 루트에서 다음 PowerShell 명령으로 만들 수 있습니다.
+1. Plexkm.KM 저장소를 설치합니다.
+2. 저장소의 `외형 → 스킨`에서 `Plex KM Skin`을 설치하고 스킨으로 전환합니다.
+3. 화면 안내에 따라 저장소의 `비디오 애드온`에서 `Plex KM`을 설치합니다.
+4. 플러그인 설치 화면을 닫으면 PKM 홈이 자동으로 시작됩니다.
+
+개발 테스트용 ZIP은 저장소 루트에서 다음 PowerShell 명령으로 만듭니다.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\tools\build_release.ps1

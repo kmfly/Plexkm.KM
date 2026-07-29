@@ -1,8 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<addon id="skin.plex.km" version="1.0.0" name="Plex KM Skin" provider-name="KM">
+<addon id="skin.plex.km" version="1.0.1" name="Plex KM Skin" provider-name="KM">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
-		<import addon="plugin.video.plex_km" version="1.0.0" />
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
