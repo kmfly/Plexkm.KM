@@ -2206,6 +2206,80 @@ def _service_stopping(monitor=None):
     except Exception:
         return False
 
+def _pkm_skin_install_state_v1917():
+    installed = False
+    try:
+        installed = bool(xbmc.getCondVisibility("System.HasAddon(skin.plex.km)"))
+    except Exception:
+        installed = False
+    if not installed:
+        try:
+            xbmcaddon.Addon("skin.plex.km")
+            installed = True
+        except Exception:
+            installed = False
+    try:
+        active_skin = str(xbmc.getSkinDir() or "")
+    except Exception:
+        active_skin = ""
+    return installed, active_skin
+
+
+def _show_pkm_skin_notice_v1917(state):
+    try:
+        if state == "missing":
+            message = "KM 저장소의 외형 > 스킨에서 Plex KM Skin을 설치해 주세요."
+        else:
+            message = "Plex KM Skin으로 전환해 주세요."
+        icon = ADDON.getAddonInfo("icon") or xbmcgui.NOTIFICATION_INFO
+        xbmcgui.Dialog().notification("Plex KM", message, icon, 15000, False)
+        xbmc.log("[%s] INSTALL_GATE_NOTICE_V1917 state=%s" % (ADDON_ID, state), xbmc.LOGINFO)
+    except Exception as exc:
+        xbmc.log("[%s] INSTALL_GATE_NOTICE_FAILED_V1917 state=%s err=%s" % (ADDON_ID, state, exc), xbmc.LOGWARNING)
+
+
+def _wait_for_pkm_skin_active_v1917(monitor):
+    """Wait without starting PKM until its skin is installed and active."""
+    notified_state = ""
+    stable_ready = 0
+    last_logged_state = None
+    while not monitor.abortRequested() and not _service_stopping(monitor):
+        installed, active_skin = _pkm_skin_install_state_v1917()
+        modal = _settings_dialog_active()
+        active = active_skin == "skin.plex.km"
+        ready = bool(installed and active and not modal)
+        current_state = (installed, active_skin, modal, ready)
+        if current_state != last_logged_state:
+            xbmc.log(
+                "[%s] INSTALL_GATE_STATE_V1917 installed=%d active_skin=%s modal=%d ready=%d" % (
+                    ADDON_ID,
+                    1 if installed else 0,
+                    active_skin or "-",
+                    1 if modal else 0,
+                    1 if ready else 0,
+                ),
+                xbmc.LOGINFO,
+            )
+            last_logged_state = current_state
+        if ready:
+            stable_ready += 1
+            if stable_ready >= 3:
+                xbmc.log(
+                    "[%s] INSTALL_GATE_PASS_V1917 stable_samples=%d" % (ADDON_ID, stable_ready),
+                    xbmc.LOGINFO,
+                )
+                return True
+        else:
+            stable_ready = 0
+            if not modal:
+                notice_state = "missing" if not installed else "inactive"
+                if notice_state != notified_state:
+                    _show_pkm_skin_notice_v1917(notice_state)
+                    notified_state = notice_state
+        if monitor.waitForAbort(0.25):
+            return False
+    return False
+
 def run():
     monitor = xbmc.Monitor()
     try:
@@ -2215,6 +2289,13 @@ def run():
         pass
     _set_service_window_stopping(False)
     _set_service_stopping(False)
+    if not _wait_for_pkm_skin_active_v1917(monitor):
+        _request_service_stop("skin_install_gate_abort_v1917")
+        return
+    xbmc.log(
+        "[%s] PKM_PATCH_ACTIVE v1917 bidirectional_install_skin_active_gate" % ADDON_ID,
+        xbmc.LOGINFO,
+    )
     # v1745: retire the v1742-v1744 sync-to-home cover transaction completely.
     # The v1744 log ended abruptly immediately after HomeFlowApplied, indicating
     # a native Kodi window-stack crash rather than a normal application exit.
